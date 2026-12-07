@@ -117,9 +117,9 @@
       "zh": "博物馆设在圣费利佩·内里旧祈祷所。先看迭戈·里韦拉的作品和何塞·马里亚·贝拉斯科的风景画，再到庭院回廊看老建筑。"
     },
     "zone": "east",
-    "address": "Oriente 4, antiguo Oratorio de San Felipe Neri",
+    "address": "Av. Oriente 4 núm. 1262, esquina con Sur 23, Centro",
     "mapQuery": "Museo de Arte del Estado de Veracruz, Orizaba",
-    "source": "https://www.orizaba.travel/wp-content/uploads/2025/06/MAPA-ORIZABA-2025.pdf#page=1",
+    "source": "https://sic.gob.mx/ficha.php?table=museo&table_id=420",
     "photo": {
       "path": "/nearby/museo-de-arte-del-estado.webp",
       "source": "https://hoyxalapa.com/2020/04/26/invita-ivec-a-recorrido-virtual-por-el-museo-de-arte-del-estado-de-veracruz/"
@@ -203,7 +203,7 @@
     "zone": "west",
     "address": "Av. de las Palmas, entre Sur 11 y Cauville",
     "mapQuery": "Jardín Botánico BIORI, Orizaba",
-    "source": "https://www.orizaba.travel/biori/",
+    "source": "https://www.orizaba.travel/biori-jardin-botanico/",
     "photo": {
       "path": "/nearby/biori.webp",
       "source": "https://www.tripadvisor.com.mx/Attraction_Review-g1082256-d19888339-Reviews-BiOri-Orizaba_Central_Mexico_and_Gulf_Coast.html"
@@ -348,9 +348,9 @@
       "zh": "沿回廊走一圈，看看拱廊怎样围合庭院。可与市政宫连游，对比两座建筑组织室内空间的方式。"
     },
     "zone": "west",
-    "address": "Ex Convento de San José de Gracia, Centro",
+    "address": "Poniente 7, entre Sur 4 y Sur 6, Centro",
     "mapQuery": "Ex Convento San José de Gracia Orizaba",
-    "source": "https://www.orizaba.travel/convento-san-jose-de-gracia/",
+    "source": "https://www.orizaba.travel/ex-convento-de-san-jose-de-gracia/",
     "photo": {
       "path": "/nearby/ex-convento-san-jose.webp",
       "source": "https://www.tripadvisor.ru/Attraction_Review-g1082256-d12617120-Reviews-Ex_Convento_de_San_Jose_de_Gracia-Orizaba_Central_Mexico_and_Gulf_Coast.html"

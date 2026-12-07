@@ -17,6 +17,15 @@ export const visitFacts: Record<string, Visit> = {
     price: { es: 'Jardines gratis. Pase de museos para foráneos: $25 MXN.', en: 'Gardens are free. Museum pass for nonresidents: MXN 25.', zh: '花园免费。外地游客博物馆通票 25 墨西哥比索。' },
   },
   'paseo-del-rio': { price: free },
+  biori: {
+    hours: daily('10:00–18:00'),
+    price: { es: 'Foráneos: $50 MXN. Residentes con credencial: $30 MXN.', en: 'Nonresidents: MXN 50. Residents with ID: MXN 30.', zh: '外地游客 50 墨西哥比索，持当地居民证 30 墨西哥比索。' },
+  },
+  'ex-convento-san-jose': {
+    hours: { es: 'Martes a domingo, 10:00–18:00. Abre también los lunes en vacaciones y puentes.', en: 'Tuesday to Sunday, 10:00–18:00. Mondays also open during holidays and long weekends.', zh: '周二至周日 10:00–18:00。假期和连休期间周一也开放。' },
+    price: { es: 'Entrada general $50 MXN. Residentes con credencial INE: $30 MXN.', en: 'General admission MXN 50. Residents with voter ID: MXN 30.', zh: '普通门票 50 墨西哥比索，持选民证的本地居民 30 墨西哥比索。' },
+  },
+  'museo-de-arte-del-estado': { price: free },
   '500-escalones': { hours: daily('07:00–18:00'), price: free },
   'tobogan-de-la-montana': {
     hours: { es: 'Jueves a lunes, 10:00–18:30 en temporada regular. A diario en vacaciones.', en: 'Thursday to Monday, 10:00–18:30 in regular season. Daily during holiday periods.', zh: '常规时段为周四至周一 10:00–18:30，假期每天开放。' },
