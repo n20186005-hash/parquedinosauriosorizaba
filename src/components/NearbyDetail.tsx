@@ -2,6 +2,7 @@ import type { Locale } from '@/i18n/routing';
 import { SITE } from '@/lib/site-config';
 import { nearbyPath, nearbyPlaces, placeMap, zones, type NearbyPlace } from '@/lib/nearby';
 import editorialData from '@/lib/nearby-editorial.json';
+import { accessFaq, nearbyProfile } from '@/lib/nearby-profile';
 import { tripCopy } from '@/lib/nearby-guide';
 import { managementNote } from '@/lib/nearby-management';
 import { visitFacts, zoneTransport } from '@/lib/nearby-visit';
@@ -11,6 +12,7 @@ import { nearbyLabel, PlaceCards } from './NearbyLinks';
 
 const copy = {
   es: {
+    type: 'Tipo de lugar', access: 'Cómo se visita', firstStop: '¿Qué tipo de visita puedo hacer aquí?',
     explore: 'Descubre este lugar', highlights: 'Puntos destacados', heritage: 'Historia y arquitectura', cautions: 'Antes de ir', photos: 'Dónde tomar fotos', stay: 'Dónde alojarse', directions: 'Dirección y mapa', ratings: 'Puntuación en Google Maps', lodgingLink: 'Directorio de alojamiento de Orizaba', lastEntry: '¿Qué debo revisar antes de llegar?', whereStay: '¿Desde qué zona conviene salir?', area: 'Municipio', region: 'Estado',
     home: 'Inicio', about: 'Acerca de', walk: 'Recorrido a pie', routeQuestion: '¿Qué recorrido conviene seguir y dónde tomar fotos?', plan: 'Qué ver y cómo organizar la visita', info: 'Información práctica',
     location: 'Ubicación', operator: 'Administración', hours: 'Horario', price: 'Entrada',
@@ -23,6 +25,7 @@ const copy = {
 
   },
   en: {
+    type: 'Attraction type', access: 'Visitor access', firstStop: 'What kind of visit should I plan?',
     explore: 'Explore the site', highlights: 'Highlights', heritage: 'History and architecture', cautions: 'Before you go', photos: 'Photo spots', stay: 'Where to stay', directions: 'Address and map', ratings: 'Google Maps rating', lodgingLink: 'Orizaba accommodation directory', lastEntry: 'What should I check before arriving?', whereStay: 'What area makes a good base?', area: 'Municipality', region: 'State',
     home: 'Home', about: 'About', walk: 'Walking route', routeQuestion: 'Which route should I follow and where can I take photos?', plan: 'What to see and how to visit', info: 'Visitor information',
     location: 'Location', operator: 'Operator', hours: 'Hours', price: 'Admission',
@@ -35,6 +38,7 @@ const copy = {
 
   },
   zh: {
+    type: '景点类型', access: '参观方式', firstStop: '这里适合安排哪种参观方式？',
     explore: '探索与引言', highlights: '景区特色', heritage: '历史与建筑', cautions: '游览须知', photos: '拍摄机位', stay: '住宿建议', directions: '地址与导航', ratings: 'Google 地图评分', lodgingLink: '奥里萨巴住宿名录', lastEntry: '出发前要确认哪些安排？', whereStay: '住在哪一带方便出发？', area: '所在市镇', region: '所在州',
     home: '首页', about: '关于', walk: '编号游览路线', routeQuestion: '怎么走，在哪里拍照？', plan: '看点与游览建议', info: '基本信息',
     location: '位置', operator: '管理主体', hours: '开放时间', price: '门票',
@@ -66,6 +70,7 @@ export default function NearbyDetail({ locale, place }: { locale: Locale; place:
   const map = placeMap(place);
   const visit = visitFacts[place.slug];
   const editorial = editorialData[place.slug as keyof typeof editorialData];
+  const profile = nearbyProfile(place.slug, locale);
   const trip = tripCopy(place.slug, zone, locale);
   const locality = place.locality ?? SITE.city;
   const walkAndPhoto = editorial.walk[locale].split(/(?<=[.!?])\s+|(?<=。)/).filter(Boolean);
@@ -76,6 +81,8 @@ export default function NearbyDetail({ locale, place }: { locale: Locale; place:
   const mapLabel = `${t.map} ${title} · Google Maps`;
   const facts = [
     [t.location, place.address],
+    [t.type, profile.type],
+    [t.access, profile.access],
     [t.area, locality],
     [t.region, 'Veracruz'],
     [t.operator, visit?.operator?.[locale]],
@@ -83,10 +90,12 @@ export default function NearbyDetail({ locale, place }: { locale: Locale; place:
     [t.price, visit?.price?.[locale]],
   ].filter(([, value]) => value);
   const neighbors = nearbyPlaces.filter((item) => item.zone === zone && item.slug !== place.slug).slice(0, 3);
+  const additionalFaq = accessFaq[place.slug]?.[locale];
   const faq = [
     [t.arrival, place.address],
     [t.planQuestion, place.description[locale]],
     [t.routeQuestion, editorial.walk[locale]],
+    ...(additionalFaq ? [additionalFaq] : [[t.firstStop, `${profile.type} · ${profile.access}`]]),
     [t.tickets, [visit?.hours?.[locale], visit?.price?.[locale]].filter(Boolean).join(' ') || trip.tickets],
     [t.transit, transport],
     [t.lastEntry, trip.caution],
@@ -156,13 +165,14 @@ export default function NearbyDetail({ locale, place }: { locale: Locale; place:
             {(aboutParts.length > 1 ? aboutParts.slice(1) : aboutParts).map((point) => <li key={point}>{point}</li>)}
           </ul></Section>
           <Section title={t.info}>
-            <dl className="mb-4 grid gap-3 sm:grid-cols-2">
+            <table className="mb-4 w-full text-left"><tbody>
               {facts.map(([label, value]) => (
-                <div key={label} className="rounded-lg p-4" style={{ background: 'var(--bg-tertiary)' }}>
-                  <dt className="font-semibold">{label}</dt><dd>{value}</dd>
-                </div>
+                <tr key={label} className="border-b align-top" style={{ borderColor: 'var(--border-color)' }}>
+                  <th scope="row" className="w-1/3 py-3 pr-4 font-semibold">{label}</th>
+                  <td className="py-3">{value}</td>
+                </tr>
               ))}
-            </dl>
+            </tbody></table>
             <a className="underline" href={place.source}>{t.source}</a>
           </Section>
           <Section title={t.hours}>

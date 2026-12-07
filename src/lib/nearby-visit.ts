@@ -11,12 +11,16 @@ export const visitFacts: Record<string, Visit> = {
     hours: { es: 'Jueves a domingo, 10:00–21:00 en temporada regular. A diario en vacaciones.', en: 'Thursday to Sunday, 10:00–21:00 in regular season. Daily during holiday periods.', zh: '常规时段为周四至周日 10:00–21:00，假期每天开放。' },
     price: { es: 'Visitantes foráneos: $150 MXN. Residentes de Orizaba: acceso con credencial de elector; algunas actividades se cobran por separado.', en: 'Nonresidents: MXN 150. Orizaba residents: entry with voter ID; some activities cost extra.', zh: '外地游客 150 墨西哥比索。奥里萨巴居民凭选民证入场，部分项目另收费。' },
   },
+  'parque-de-las-sonrisas': {
+    hours: { es: 'Jueves a domingo, 10:00–22:00. En vacaciones abre todos los días.', en: 'Thursday to Sunday, 10:00–22:00. Daily during holiday periods.', zh: '周四至周日 10:00–22:00，假期每天开放。' },
+    price: { es: 'Incluido en el acceso de Casavegas para foráneos, $150 MXN. Residentes de Orizaba: entrada libre con credencial de elector.', en: 'Included in the MXN 150 Casavegas admission for nonresidents. Orizaba residents enter free with voter ID.', zh: '外地游客的 150 墨西哥比索卡萨维加斯门票包含儿童城。本地居民凭选民证免费入场。' },
+  },
   'ojo-de-agua': { hours: daily('06:00–20:30'), price: free },
   'poliforum-mier-y-pesado': {
     hours: { es: 'Jardines: 08:00–22:00. Museos: 10:00–19:00. Ambos a diario.', en: 'Gardens: 08:00–22:00. Museums: 10:00–19:00. Both open daily.', zh: '花园 08:00–22:00，博物馆 10:00–19:00，均每天开放。' },
     price: { es: 'Jardines gratis. Pase de museos para foráneos: $25 MXN.', en: 'Gardens are free. Museum pass for nonresidents: MXN 25.', zh: '花园免费。外地游客博物馆通票 25 墨西哥比索。' },
   },
-  'paseo-del-rio': { price: free },
+  'paseo-del-rio': { hours: daily('09:00–20:00'), price: free },
   biori: {
     hours: daily('10:00–18:00'),
     price: { es: 'Foráneos: $50 MXN. Residentes con credencial: $30 MXN.', en: 'Nonresidents: MXN 50. Residents with ID: MXN 30.', zh: '外地游客 50 墨西哥比索，持当地居民证 30 墨西哥比索。' },
