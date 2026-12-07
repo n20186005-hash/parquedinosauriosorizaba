@@ -1,3 +1,5 @@
+import ParkVisitFacts from './ParkVisitFacts';
+import { NearbyLinks } from './NearbyLinks';
 import { SITE } from '@/lib/site-config';
 import { topicContent, TOPIC_SLUGS, type TopicSlug } from '@/lib/topics';
 import type { Locale } from '@/i18n/routing';
@@ -97,6 +99,7 @@ export default function TopicPage({
 
       {/* Sections */}
       <div className="max-w-4xl mx-auto px-4 sm:px-6 section-padding">
+        <ParkVisitFacts locale={locale} />
         {content.sections.map((section) => (
           <section key={section.id} id={section.id} className="mb-10" style={{ scrollMarginTop: '5rem' }}>
             <h2
@@ -168,6 +171,7 @@ export default function TopicPage({
                 </p>
               </a>
             ))}
+            <NearbyLinks locale={locale} />
           </div>
         </section>
       </div>

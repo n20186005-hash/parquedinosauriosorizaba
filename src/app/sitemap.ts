@@ -1,10 +1,14 @@
 import { MetadataRoute } from 'next';
 
+import { SITE } from '@/lib/site-config';
+import { nearbyAlternates, nearbyPath, nearbyPlaces } from '@/lib/nearby';
+import { routing } from '@/i18n/routing';
+
 export const dynamic = 'force-static';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://parquedinosauriosorizaba.com';
-  const locales = ['zh', 'en', 'es'];
+  const baseUrl = SITE.baseUrl;
+  const locales = routing.locales;
 
   const routes = [
     '',
@@ -23,9 +27,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const route of routes) {
       sitemap.push({
         url: `${baseUrl}/${locale}${route}`,
-        lastModified: new Date(),
         changeFrequency: route === '' ? 'weekly' : 'monthly',
         priority: route === '' ? 1 : route.startsWith('/precios') || route === '/como-llegar' ? 0.8 : 0.5,
+      });
+    }
+  }
+
+  for (const slug of [undefined, ...nearbyPlaces.map((place) => place.slug)]) {
+    const languages = nearbyAlternates(slug);
+    for (const locale of locales) {
+      sitemap.push({
+        url: baseUrl + nearbyPath(locale, slug),
+        alternates: { languages },
       });
     }
   }

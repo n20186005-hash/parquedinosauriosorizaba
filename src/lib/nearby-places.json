@@ -1,0 +1,653 @@
+[
+  {
+    "slug": "casavegas",
+    "name": {
+      "es": "Casavegas",
+      "en": "Casavegas",
+      "zh": "卡萨维加斯中世纪乐园"
+    },
+    "description": {
+      "es": "Empieza por el acceso de Avenida Cri-Cri. La plaza y las fachadas medievales dan paso a actividades como tiro con arco. Si tu plan principal son los dinosaurios, reserva primero tiempo para ese circuito y deja las actividades de Casavegas para después.",
+      "en": "Start at the Avenida Cri-Cri entrance. The main square and medieval façades lead to activities such as archery. If dinosaurs are the main draw for your group, do that circuit first and leave time for Casavegas afterward.",
+      "zh": "从克里克里大道入口进入，先逛中世纪风格的广场和建筑，再了解射箭等体验项目。以恐龙公园为主的亲子行程可以先看恐龙，回程再参加卡萨维加斯的活动。"
+    },
+    "zone": "east",
+    "address": "Av. Cri-Cri, entre Av. 5 y Av. 7",
+    "mapQuery": "Casavegas, Orizaba",
+    "source": "https://www.orizaba.travel/casavegas/",
+    "photo": {
+      "path": "/nearby/casavegas.webp",
+      "source": "https://xeu.mx/estado-de-veracruz/1249226/casavegas-un-viaje-al-medioevo-en-el-pueblo-magico-de-orizaba"
+    }
+  },
+  {
+    "slug": "parque-de-las-sonrisas",
+    "name": {
+      "es": "Parque de las Sonrisas",
+      "en": "Park of Smiles",
+      "zh": "微笑公园"
+    },
+    "description": {
+      "es": "Dedica la parada a los juegos infantiles junto al circuito de dinosaurios. Acuerda con los niños un punto de encuentro junto al área de juegos y deja el paseo por las figuras para un tramo separado.",
+      "en": "Make this the playground break on a dinosaur park outing. Pick a meeting point by the play equipment, then set aside a separate stretch of time for the dinosaur figures.",
+      "zh": "这座儿童游乐公园与恐龙公园相邻，适合在看模型前后安排一段自由玩耍时间。同行孩子较多时，可在游乐区旁先约定集合点。"
+    },
+    "zone": "east",
+    "address": "Priv. de Circunvalación, Agrícola Moctezuma",
+    "mapQuery": "Parque de las Sonrisas, Orizaba",
+    "source": "https://www.orizaba.travel/ciudad-sonrisas/",
+    "photo": {
+      "path": "/nearby/parque-de-las-sonrisas.webp",
+      "source": "https://www.tripadvisor.ch/Attraction_Review-g1082256-d12617024-Reviews-Parque_de_las_Sonrisas-Orizaba_Central_Mexico_and_Gulf_Coast.html"
+    }
+  },
+  {
+    "slug": "planetario",
+    "name": {
+      "es": "Planetario Orizaba",
+      "en": "Orizaba Planetarium",
+      "zh": "奥里萨巴天文馆"
+    },
+    "description": {
+      "es": "Consulta la cartelera al llegar y elige primero una función en el domo. Organiza los juegos y la visita a los dinosaurios alrededor de la hora de proyección para evitar volver con prisa.",
+      "en": "Check the program on arrival and choose a show in the dome first. Fit playground time and the dinosaur park around the screening so you can return without rushing.",
+      "zh": "抵达后先看节目表，选定球幕放映场次，再安排附近的儿童游乐区和恐龙公园行程，回馆时便不用赶路。"
+    },
+    "zone": "east",
+    "address": "Av. Cri-Cri, entre Av. 5 y Privada de Av. Cri-Cri",
+    "mapQuery": "Planetario Orizaba",
+    "source": "https://www.orizaba.travel/planetario-orizaba/",
+    "photo": {
+      "path": "/nearby/planetario.webp",
+      "source": "https://www.tripadvisor.com/Attraction_Review-g1082256-d23254813-Reviews-Planetario_Orizaba-Orizaba_Central_Mexico_and_Gulf_Coast.html"
+    }
+  },
+  {
+    "slug": "ojo-de-agua",
+    "name": {
+      "es": "Laguna de Ojo de Agua",
+      "en": "Ojo de Agua Lagoon",
+      "zh": "奥霍德阿瓜泉湖"
+    },
+    "description": {
+      "es": "Recorre primero la orilla del manantial para ver el agua y el paisaje del valle. Si el plan familiar incluye nadar, revisa las zonas señalizadas y separa el tiempo de baño del paseo por la laguna.",
+      "en": "Walk the spring-fed shore first for views of the water and valley. If swimming is on the family itinerary, check the posted swimming areas and allow time for both the water and the shore.",
+      "zh": "先沿泉湖岸边散步，看看水面和山谷景色。若带孩子下水，先确认现场标示的游泳区域，把戏水和岸边散步分开安排。"
+    },
+    "zone": "east",
+    "address": "Calle 1, entre Av. 5 y Av. 7, Rafael Alvarado",
+    "mapQuery": "Laguna de Ojo de Agua, Orizaba",
+    "source": "https://www.orizaba.travel/ojo-de-agua/",
+    "photo": {
+      "path": "/nearby/ojo-de-agua.webp",
+      "source": "https://mx.pinterest.com/pin/283656476513214175/"
+    }
+  },
+  {
+    "slug": "poliforum-mier-y-pesado",
+    "name": {
+      "es": "Poliforum Mier y Pesado",
+      "en": "Mier y Pesado Cultural Center",
+      "zh": "米耶尔与佩萨多文化中心"
+    },
+    "description": {
+      "es": "Sube por la escalinata para ver la fachada y continúa por los jardines. Si viajas con niños, el museo de Francisco Gabilondo Soler permite enlazar los personajes de Cri-Cri con las canciones del compositor.",
+      "en": "Walk up the main stairs for a view of the façade and continue through the gardens. With children, make time for the Francisco Gabilondo Soler museum, where Cri-Cri characters connect the exhibits to his songs.",
+      "zh": "从正门台阶看建筑立面，再沿花园散步。带孩子参观时，可以去弗朗西斯科·加维隆多·索莱尔博物馆，把「蟋蟀歌手 Cri-Cri」的角色和歌曲串起来看。"
+    },
+    "zone": "east",
+    "address": "Av. Oriente 6, entre Sur 29 y Sur 33",
+    "mapQuery": "Poliforum Mier y Pesado, Orizaba",
+    "source": "https://www.orizaba.travel/poliforum-mier-y-pesado/",
+    "photo": {
+      "path": "/nearby/poliforum-mier-y-pesado.webp",
+      "source": "https://commons.wikimedia.org/wiki/File%3APoliforum_Mier_y_Pesado%2C_Orizaba%2C_Veracruz_03.jpg"
+    }
+  },
+  {
+    "slug": "museo-de-arte-del-estado",
+    "name": {
+      "es": "Museo de Arte del Estado de Veracruz",
+      "en": "Veracruz State Art Museum",
+      "zh": "韦拉克鲁斯州立艺术博物馆"
+    },
+    "description": {
+      "es": "El antiguo oratorio de San Felipe Neri reúne pintura mexicana y un patio conventual. Dedica tiempo a las salas de Diego Rivera y a los paisajes de José María Velasco antes de recorrer los arcos del patio.",
+      "en": "The former San Felipe Neri Oratory pairs Mexican paintings with a historic courtyard. Spend time with Diego Rivera’s work and José María Velasco’s landscapes before walking the courtyard arcades.",
+      "zh": "博物馆设在圣费利佩·内里旧祈祷所。先看迭戈·里韦拉的作品和何塞·马里亚·贝拉斯科的风景画，再到庭院回廊看老建筑。"
+    },
+    "zone": "east",
+    "address": "Oriente 4, antiguo Oratorio de San Felipe Neri",
+    "mapQuery": "Museo de Arte del Estado de Veracruz, Orizaba",
+    "source": "https://www.orizaba.travel/wp-content/uploads/2025/06/MAPA-ORIZABA-2025.pdf#page=1",
+    "photo": {
+      "path": "/nearby/museo-de-arte-del-estado.webp",
+      "source": "https://hoyxalapa.com/2020/04/26/invita-ivec-a-recorrido-virtual-por-el-museo-de-arte-del-estado-de-veracruz/"
+    }
+  },
+  {
+    "slug": "santuario-de-la-concordia",
+    "name": {
+      "es": "Santuario de la Concordia",
+      "en": "La Concordia Sanctuary",
+      "zh": "协和圣殿"
+    },
+    "description": {
+      "es": "Observa desde el espacio abierto la relación entre el templo y el antiguo conjunto religioso. Durante un oficio, aprovecha para ver la fachada y el entorno antes de entrar.",
+      "en": "From the open space, look at how the church relates to the former religious complex. During a service, spend time with the façade and surroundings before entering.",
+      "zh": "从前方开阔处看教堂与旧宗教建筑群的关系。遇到礼拜时，可以先在外面看立面和周边街景，等仪式结束再入内。"
+    },
+    "zone": "east",
+    "address": "La Concordia, Orizaba, Veracruz",
+    "mapQuery": "Santuario de la Concordia, Orizaba",
+    "source": "https://www.orizaba.travel/wp-content/uploads/2025/06/MAPA-ORIZABA-2025.pdf#page=1",
+    "photo": {
+      "path": "/nearby/santuario-de-la-concordia.webp",
+      "source": "https://mibellaorizabahotel.com/iglesia-la-concordia/"
+    }
+  },
+  {
+    "slug": "mercado-cerritos",
+    "name": {
+      "es": "Mercado Cerritos",
+      "en": "Cerritos Market",
+      "zh": "塞里托斯市场"
+    },
+    "description": {
+      "es": "Recorre primero los pasillos para comparar los puestos de comida preparada. Una parada por una memela permite hacer una pausa antes de seguir hacia el Aeroparque.",
+      "en": "Walk the aisles first to see what the cooked-food stalls are serving. Stop for a memela before continuing to Aeroparque.",
+      "zh": "先走一圈熟食摊，再挑一摊尝尝墨西哥厚玉米饼 memela。去航空公园前，可以把这里当作一站用餐。"
+    },
+    "zone": "north",
+    "address": "Mercado Cerritos, Orizaba, Veracruz",
+    "mapQuery": "Mercado Cerritos, Orizaba",
+    "source": "https://www.orizaba.travel/wp-content/uploads/2025/06/MAPA-ORIZABA-2025.pdf#page=1",
+    "photo": {
+      "path": "/nearby/mercado-cerritos.webp",
+      "source": "https://guacamole.radioformula.com.mx/dondecomer/el-mercado-de-orizaba-que-es-un-paraiso-gastronomico-y-hay-gorditas-gigantes-de-frijol-y-alberjon-20260602-0010.html"
+    }
+  },
+  {
+    "slug": "aeroparque",
+    "name": {
+      "es": "Aeroparque Orizaba",
+      "en": "Orizaba Aviation Park",
+      "zh": "奥里萨巴航空公园"
+    },
+    "description": {
+      "es": "Empieza alrededor del Boeing 727 para ver el fuselaje y las alas desde fuera. Si quieres usar un simulador, consulta su acceso y tarifa antes de comprar tus boletos.",
+      "en": "Walk around the Boeing 727 first to see the fuselage and wings from outside. If you want to use a simulator, ask about access and the separate charge before buying tickets.",
+      "zh": "先绕波音 727 看机身和机翼。想体验飞行模拟器，可在买票时一并询问场次和单独收费。"
+    },
+    "zone": "north",
+    "address": "Prolongación Norte 2, 2297, Abelardo L. Rodríguez",
+    "mapQuery": "Aeroparque Orizaba",
+    "source": "https://www.orizaba.travel/aeroparque-orizaba/",
+    "photo": {
+      "path": "/nearby/aeroparque.webp",
+      "source": "https://www.xeu.mx/nota.cfm?id=1176050"
+    }
+  },
+  {
+    "slug": "biori",
+    "name": {
+      "es": "Jardín Botánico BIORI",
+      "en": "BIORI Botanical Garden",
+      "zh": "BIORI 植物园"
+    },
+    "description": {
+      "es": "El jardín japonés ofrece un cambio de ritmo después de las calles del centro. Sigue el recorrido marcado y deja tiempo para mirar las plantas y el agua desde los senderos.",
+      "en": "The Japanese garden is a quieter stop after the downtown streets. Follow the marked path and give yourself time to look at the plants and water from the walkways.",
+      "zh": "日式庭园适合在逛完老城后放慢脚步。沿标示步道走，留时间观察水景与植物。"
+    },
+    "zone": "west",
+    "address": "Av. de las Palmas, entre Sur 11 y Cauville",
+    "mapQuery": "Jardín Botánico BIORI, Orizaba",
+    "source": "https://www.orizaba.travel/biori/",
+    "photo": {
+      "path": "/nearby/biori.webp",
+      "source": "https://www.tripadvisor.com.mx/Attraction_Review-g1082256-d19888339-Reviews-BiOri-Orizaba_Central_Mexico_and_Gulf_Coast.html"
+    }
+  },
+  {
+    "slug": "paseo-del-rio",
+    "name": {
+      "es": "Paseo del Río y Reserva Animal",
+      "en": "River Walk and Animal Reserve",
+      "zh": "河滨步道与动物保护区"
+    },
+    "description": {
+      "es": "La plaza Pichucalco, junto a la base del teleférico, es un punto práctico para incorporarte al paseo. Si vas con niños, elige un tramo junto al río y vuelve por el mismo acceso.",
+      "en": "Plaza Pichucalco by the lower cable-car station is a practical place to join the river walk. With children, pick one stretch beside the river and return through the same access.",
+      "zh": "从缆车下站旁的皮丘卡尔科广场进入河滨步道很方便。带孩子时，选一段沿河走，再从同一入口返回。"
+    },
+    "zone": "west",
+    "address": "Acceso por Plaza Pichucalco",
+    "mapQuery": "Paseo del Río Orizaba",
+    "source": "https://www.orizaba.travel/paseo-del-rio/",
+    "photo": {
+      "path": "/nearby/paseo-del-rio.webp",
+      "source": "https://www.travesiasdigital.com/comercial/galardon-turistico-mi-veracruz-2020/"
+    }
+  },
+  {
+    "slug": "teleferico",
+    "name": {
+      "es": "Teleférico de Orizaba",
+      "en": "Orizaba Cable Car",
+      "zh": "奥里萨巴缆车"
+    },
+    "description": {
+      "es": "Ve a la estación inferior junto al río y comprueba cómo funciona el regreso antes de subir. En la cabina, mira cómo el trazado urbano del valle se abre a medida que ganas altura.",
+      "en": "Use the lower station beside the river and check return-trip arrangements before boarding. In the cabin, watch the city grid open out across the valley as you climb.",
+      "zh": "从河边的缆车下站出发，上车前先确认返程安排。车厢升高后，可以看到山谷中逐渐展开的城市街区。"
+    },
+    "zone": "west",
+    "address": "Plaza Pichucalco, estación inferior",
+    "mapQuery": "Teleférico de Orizaba",
+    "source": "https://www.orizaba.travel/teleferico-y-ecoparque-cerro-del-borrego/",
+    "photo": {
+      "path": "/nearby/teleferico.webp",
+      "source": "https://accidentallywesanderson.com/places/teleferico-de-orizaba/"
+    }
+  },
+  {
+    "slug": "cerro-del-borrego",
+    "name": {
+      "es": "Ecoparque Cerro del Borrego",
+      "en": "Cerro del Borrego Ecopark",
+      "zh": "博雷戈山生态公园"
+    },
+    "description": {
+      "es": "Arriba, combina los miradores con el museo dedicado a la batalla del 13 de junio de 1862. Si subes por el sendero, revisa las condiciones del acceso y deja margen para el descenso.",
+      "en": "At the summit, pair the viewpoints with the museum devoted to the battle of June 13, 1862. If you hike up, check trail conditions and leave time for the descent.",
+      "zh": "到山顶后，把观景台和介绍 1862 年 6 月 13 日战役的博物馆一起逛。步行上山前先看入口通告，也要给下山留时间。"
+    },
+    "zone": "west",
+    "address": "Cima del Cerro del Borrego, Orizaba",
+    "mapQuery": "Ecoparque Cerro del Borrego, Orizaba",
+    "source": "https://www.orizaba.travel/teleferico-y-ecoparque-cerro-del-borrego/",
+    "photo": {
+      "path": "/nearby/cerro-del-borrego.webp",
+      "source": "https://mexicotrip.mx/realiza-el-famoso-recorrido-de-los-500-escalones"
+    }
+  },
+  {
+    "slug": "tobogan-de-la-montana",
+    "name": {
+      "es": "Tobogán de la Montaña",
+      "en": "Orizaba Mountain Coaster",
+      "zh": "奥里萨巴山地滑车"
+    },
+    "description": {
+      "es": "Dirígete a la entrada propia del tobogán para conocer las reglas de altura y acompañamiento antes de hacer fila. La atracción baja por un riel en la ladera y tiene un acceso distinto al del teleférico.",
+      "en": "Go to the coaster’s own entrance and check height and accompaniment rules before queuing. The ride descends on a hillside track and uses a separate entrance from the cable car.",
+      "zh": "先到滑车自己的入口，排队前确认身高和陪同要求。滑车沿山坡轨道下行，入口与缆车站分开。"
+    },
+    "zone": "east",
+    "address": "Priv. de Circunvalación, Rafael Alvarado",
+    "mapQuery": "Tobogán de la Montaña Orizaba",
+    "source": "https://www.orizaba.travel/tobogan-de-la-montana-2/",
+    "photo": {
+      "path": "/nearby/tobogan-de-la-montana.webp",
+      "source": "https://escapadas.mexicodesconocido.com.mx/atractivos/tobogan-de-la-montana-ecoturismo-y-adrenalina/"
+    }
+  },
+  {
+    "slug": "500-escalones",
+    "name": {
+      "es": "Paseo de los 500 Escalones",
+      "en": "500 Steps Trail",
+      "zh": "五百级台阶步道"
+    },
+    "description": {
+      "es": "La ruta escalonada mira hacia el cañón del Río Blanco y la Cascada del Elefante. Usa el acceso señalizado junto a la autopista y reserva energía para subir de vuelta por las escaleras.",
+      "en": "The stepped trail looks into the Río Blanco canyon toward Elephant Falls. Use the signed access by the highway and save energy for the climb back up the steps.",
+      "zh": "这条台阶步道面向里奥布兰科峡谷和大象瀑布。从公路旁有标志的入口进入，下行前要为返程爬楼梯留足体力。"
+    },
+    "zone": "west",
+    "address": "Autopista Orizaba–Córdoba, km 273+620",
+    "mapQuery": "500 Escalones Orizaba",
+    "source": "https://www.orizaba.travel/500-escalones/",
+    "photo": {
+      "path": "/nearby/500-escalones.webp",
+      "source": "https://mindtrip.ai/attraction/orizaba-veracruz/500-escalones/at-dWrmaIoL"
+    }
+  },
+  {
+    "slug": "palacio-municipal",
+    "name": {
+      "es": "Palacio Municipal de Orizaba",
+      "en": "Orizaba Municipal Palace",
+      "zh": "奥里萨巴市政宫"
+    },
+    "description": {
+      "es": "Desde la explanada se aprecia el frente del edificio. En el interior, busca el mural de José Clemente Orozco y pregunta qué salas están abiertas antes de recorrer el palacio.",
+      "en": "See the building’s frontage from the esplanade. Inside, look for the mural by José Clemente Orozco and ask which rooms are open before touring the palace.",
+      "zh": "先在前广场看市政宫外立面。进入后可找何塞·克莱门特·奥罗斯科的壁画，再询问当天开放哪些展室。"
+    },
+    "zone": "west",
+    "address": "Colón Poniente 320, Centro",
+    "mapQuery": "Palacio Municipal Orizaba",
+    "source": "https://www.orizaba.travel/museo-palacio-orizaba/",
+    "photo": {
+      "path": "/nearby/palacio-municipal.webp",
+      "source": "https://escapadas.mexicodesconocido.com.mx/atractivos/palacio-municipal-orizaba/"
+    }
+  },
+  {
+    "slug": "ex-convento-san-jose",
+    "name": {
+      "es": "Ex Convento de San José de Gracia",
+      "en": "Former Convent of San José de Gracia",
+      "zh": "圣何塞·德格拉西亚旧修道院"
+    },
+    "description": {
+      "es": "Recorre el claustro y observa cómo los arcos organizan el patio. Enlaza la visita con el Palacio Municipal para comparar dos formas muy distintas de usar el espacio interior.",
+      "en": "Walk the cloister and see how the arcades frame the courtyard. Pair it with the Municipal Palace to compare how two very different buildings use their interior spaces.",
+      "zh": "沿回廊走一圈，看看拱廊怎样围合庭院。可与市政宫连游，对比两座建筑组织室内空间的方式。"
+    },
+    "zone": "west",
+    "address": "Ex Convento de San José de Gracia, Centro",
+    "mapQuery": "Ex Convento San José de Gracia Orizaba",
+    "source": "https://www.orizaba.travel/convento-san-jose-de-gracia/",
+    "photo": {
+      "path": "/nearby/ex-convento-san-jose.webp",
+      "source": "https://www.tripadvisor.ru/Attraction_Review-g1082256-d12617120-Reviews-Ex_Convento_de_San_Jose_de_Gracia-Orizaba_Central_Mexico_and_Gulf_Coast.html"
+    }
+  },
+  {
+    "slug": "alameda",
+    "name": {
+      "es": "Alameda Francisco Gabilondo Soler",
+      "en": "Francisco Gabilondo Soler Park",
+      "zh": "加维隆多·索莱尔林荫公园"
+    },
+    "description": {
+      "es": "Haz una pausa bajo los árboles y busca el monumento de Francisco Gabilondo Soler. El paseo enlaza bien con el antiguo convento si quieres alternar edificios históricos y espacios abiertos.",
+      "en": "Take a break under the trees and look for the Francisco Gabilondo Soler monument. The park pairs well with the former convent for a mix of historic buildings and outdoor space.",
+      "zh": "在树荫下休息，找找弗朗西斯科·加维隆多·索莱尔的纪念雕塑。从这里可接着去旧修道院，在室外公园与历史建筑之间换换节奏。"
+    },
+    "zone": "west",
+    "address": "Colón Poniente, entre Sur 10 y Norte 11",
+    "mapQuery": "Alameda Francisco Gabilondo Soler Orizaba",
+    "source": "https://www.orizaba.travel/alameda/",
+    "photo": {
+      "path": "/nearby/alameda.webp",
+      "source": "https://www.tripadvisor.com/Attraction_Review-g1082256-d7751649-Reviews-Alameda_Francisco_Gabilondo_Soler_Cri_Cri-Orizaba_Central_Mexico_and_Gulf_Coast.html"
+    }
+  },
+  {
+    "slug": "palacio-de-hierro",
+    "name": {
+      "es": "Palacio de Hierro",
+      "en": "Iron Palace",
+      "zh": "铁宫"
+    },
+    "description": {
+      "es": "Observa las columnas metálicas, la galería superior y la torre del reloj desde la calle. Dentro hay varios museos temáticos, así que puedes elegir fútbol, historia local o industria según tus intereses.",
+      "en": "Look at the metal columns, upper gallery and clock tower from the street. Inside are several small museums, so choose football, local history or industry according to your interests.",
+      "zh": "从街上看金属立柱、二楼长廊和钟楼。楼内有数个主题展馆，可按兴趣选择足球、地方历史或工业展。"
+    },
+    "zone": "center",
+    "address": "Francisco I. Madero Norte, Centro",
+    "mapQuery": "Palacio de Hierro Orizaba",
+    "source": "https://www.orizaba.travel/palacio-de-hierro/",
+    "photo": {
+      "path": "/nearby/palacio-de-hierro.webp",
+      "source": "https://www.tripadvisor.com/Attraction_Review-g1082256-d19205134-Reviews-Palacio_de_Hierro-Orizaba_Central_Mexico_and_Gulf_Coast.html"
+    }
+  },
+  {
+    "slug": "catedral-san-miguel",
+    "name": {
+      "es": "Catedral de San Miguel Arcángel",
+      "en": "Cathedral of St. Michael the Archangel",
+      "zh": "圣米格尔总主教座堂"
+    },
+    "description": {
+      "es": "Mira la fachada desde el Parque Castillo antes de acercarte a la portada. Reserva el interior para un momento entre oficios y continúa a pie hacia el Palacio de Hierro.",
+      "en": "See the façade from Parque Castillo before walking up to the doorway. Visit inside between services and continue on foot to the Iron Palace.",
+      "zh": "先从卡斯蒂略广场看教堂正面，再走近看门廊细节。安排在礼拜间隙入内，接着步行前往铁宫。"
+    },
+    "zone": "center",
+    "address": "Parque Castillo, Centro",
+    "mapQuery": "Catedral San Miguel Arcángel Orizaba",
+    "source": "https://www.orizaba.travel/wp-content/uploads/2025/06/MAPA-ORIZABA-2025.pdf#page=1",
+    "photo": {
+      "path": "/nearby/catedral-san-miguel.webp",
+      "source": "https://www.meer.com/es/80381-un-sueno-magico-llamado-orizaba"
+    }
+  },
+  {
+    "slug": "parque-castillo",
+    "name": {
+      "es": "Parque Castillo",
+      "en": "Castillo Square",
+      "zh": "卡斯蒂略广场"
+    },
+    "description": {
+      "es": "Usa la plaza como punto de encuentro en el centro histórico. Desde los senderos y el quiosco puedes orientar la siguiente parada hacia la catedral o el Teatro Ignacio de la Llave.",
+      "en": "Use the square as a meeting point in the historic center. From the paths and bandstand, choose your next stop at the cathedral or the Ignacio de la Llave Theater.",
+      "zh": "这座广场适合作为老城集合点。从园路和凉亭一带出发，可以接着去主教座堂或伊格纳西奥·德拉利亚韦剧院。"
+    },
+    "zone": "center",
+    "address": "Madero Norte, esquina con Colón Oriente",
+    "mapQuery": "Parque Castillo Orizaba",
+    "source": "https://www.orizaba.travel/wp-content/uploads/2025/06/MAPA-ORIZABA-2025.pdf#page=1",
+    "photo": {
+      "path": "/nearby/parque-castillo.webp",
+      "source": "https://commons.wikimedia.org/wiki/File%3AParque_Castillo_en_Orizaba_visto_desde_el_Teatro_Llave_03.jpg"
+    }
+  },
+  {
+    "slug": "teatro-ignacio-de-la-llave",
+    "name": {
+      "es": "Teatro Ignacio de la Llave",
+      "en": "Ignacio de la Llave Theater",
+      "zh": "伊格纳西奥·德拉利亚韦剧院"
+    },
+    "description": {
+      "es": "Mira la fachada desde el Parque Castillo y consulta la cartelera si quieres entrar a una función. Una visita de arquitectura exterior encaja en la ruta corta desde la catedral al Palacio de Hierro.",
+      "en": "See the façade from Parque Castillo and check the program if you want to attend a show. An exterior stop fits into the short walk from the cathedral to the Iron Palace.",
+      "zh": "从卡斯蒂略广场就能看剧院立面。想进场看演出，可以先查节目；从主教座堂步行去铁宫，也可顺路停下来欣赏外观。"
+    },
+    "zone": "center",
+    "address": "Junto al Parque Castillo, Centro",
+    "mapQuery": "Teatro Ignacio de la Llave Orizaba",
+    "source": "https://www.orizaba.travel/wp-content/uploads/2025/06/MAPA-ORIZABA-2025.pdf#page=1",
+    "photo": {
+      "path": "/nearby/teatro-ignacio-de-la-llave.webp",
+      "source": "https://www.tripadvisor.es/Attraction_Review-g1082256-d12613800-Reviews-Teatro_Ignacio_de_la_Llave-Orizaba_Central_Mexico_and_Gulf_Coast.html"
+    }
+  },
+  {
+    "slug": "mercado-melchor-ocampo",
+    "name": {
+      "es": "Mercado Melchor Ocampo",
+      "en": "Melchor Ocampo Market",
+      "zh": "梅尔乔尔·奥坎波市场"
+    },
+    "description": {
+      "es": "Compara los puestos de fruta y comida preparada antes de sentarte a comer. Este mercado del centro funciona bien como pausa entre la visita al Palacio de Hierro y el recorrido de las iglesias.",
+      "en": "Compare the fruit and cooked-food stalls before sitting down. This central market makes a convenient food break between the Iron Palace and the downtown churches.",
+      "zh": "先逛水果和熟食摊，再找座位用餐。参观铁宫或几座老城教堂时，可以把这座市中心市场安排为午餐站。"
+    },
+    "zone": "center",
+    "address": "Mercado Melchor Ocampo, Centro",
+    "mapQuery": "Mercado Melchor Ocampo Orizaba",
+    "source": "https://www.orizaba.travel/wp-content/uploads/2025/06/MAPA-ORIZABA-2025.pdf#page=1",
+    "photo": {
+      "path": "/nearby/mercado-melchor-ocampo.webp",
+      "source": "https://airial.travel/attractions/mexico/orizaba/mercado-melchor-ocampo-VnKEje8F"
+    }
+  },
+  {
+    "slug": "mercado-de-artesanias",
+    "name": {
+      "es": "Mercado de Artesanías",
+      "en": "Orizaba Artisan Market",
+      "zh": "奥里萨巴手工艺市场"
+    },
+    "description": {
+      "es": "Recorre más de un pasillo para comparar materiales, acabados y precios. Si compras una pieza para el viaje, pregunta cómo se hizo y cómo protegerla para transportarla.",
+      "en": "Browse more than one aisle to compare materials, finishes and prices. If you buy something to take home, ask how it was made and how to pack it for travel.",
+      "zh": "多逛几条摊道，对比材质、做工和价格。买纪念品时，可以问问制作方法，以及路上怎么包装更稳妥。"
+    },
+    "zone": "center",
+    "address": "Mercado de Artesanías, Centro",
+    "mapQuery": "Mercado de Artesanías Orizaba",
+    "source": "https://www.orizaba.travel/wp-content/uploads/2025/06/MAPA-ORIZABA-2025.pdf#page=1",
+    "photo": {
+      "path": "/nearby/mercado-de-artesanias.webp",
+      "source": "https://floracopio.com.mx/o25668-mercado-de-artesanias/"
+    }
+  },
+  {
+    "slug": "iglesia-del-carmen",
+    "name": {
+      "es": "Iglesia de Nuestra Señora del Carmen",
+      "en": "Church of Our Lady of Mount Carmel",
+      "zh": "卡门圣母教堂"
+    },
+    "description": {
+      "es": "Detente frente a la portada para ver sus detalles; desde más lejos se distingue mejor el conjunto de la fachada. Si hay culto, continúa tu paseo y vuelve para visitar el interior.",
+      "en": "Pause at the portal for its details, then step back for the whole façade. If worship is in progress, continue your walk and return to see the interior.",
+      "zh": "先靠近看门廊的装饰，再退到远处看完整立面。遇到礼拜，可以先逛附近街区，稍后再回来看内部。"
+    },
+    "zone": "center",
+    "address": "Templo del Carmen, Centro",
+    "mapQuery": "Iglesia del Carmen Orizaba",
+    "source": "https://www.orizaba.travel/wp-content/uploads/2025/06/MAPA-ORIZABA-2025.pdf#page=1",
+    "photo": {
+      "path": "/nearby/iglesia-del-carmen.webp",
+      "source": "https://www.tripadvisor.ru/Attraction_Review-g1082256-d12619225-Reviews-Iglesia_de_Nuestra_Senora_del_Carmen-Orizaba_Central_Mexico_and_Gulf_Coast.html"
+    }
+  },
+  {
+    "slug": "iglesia-del-calvario",
+    "name": {
+      "es": "Iglesia del Calvario",
+      "en": "Calvary Church",
+      "zh": "加尔瓦略教堂"
+    },
+    "description": {
+      "es": "Incluye El Calvario como parada propia en el paseo por los templos de Orizaba. Tómate tiempo para ver la portada desde la calle y entra con calma entre celebraciones.",
+      "en": "Make El Calvario its own stop on a walk through Orizaba’s churches. Take time to see the entrance from the street and visit inside between services.",
+      "zh": "把加尔瓦略教堂作为老城教堂步行线的一站。从街上看门廊，入内参观可选在两场礼拜之间。"
+    },
+    "zone": "center",
+    "address": "Rectoría Nuestro Señor del Calvario, Orizaba",
+    "mapQuery": "Iglesia del Calvario Orizaba",
+    "source": "https://www.orizaba.travel/wp-content/uploads/2025/06/MAPA-ORIZABA-2025.pdf#page=1",
+    "photo": {
+      "path": "/nearby/iglesia-del-calvario.webp",
+      "source": "https://www.tripadvisor.com/Attraction_Review-g1082256-d12619210-Reviews-Iglesia_del_Calvario-Orizaba_Central_Mexico_and_Gulf_Coast.html"
+    }
+  },
+  {
+    "slug": "san-juan-de-dios",
+    "name": {
+      "es": "Iglesia de San Juan de Dios",
+      "en": "Church of St. John of God",
+      "zh": "圣胡安·德迪奥斯教堂"
+    },
+    "description": {
+      "es": "El templo forma parte de la historia hospitalaria de Orizaba. Mira primero la fachada desde la calle y enlaza la visita con el parque vecino para entender mejor la ubicación del conjunto.",
+      "en": "The church is part of Orizaba’s hospital history. See the frontage from the street, then walk through the neighboring park to get a sense of where the complex sits.",
+      "zh": "这座教堂与奥里萨巴早期医院的历史有关。先从街上看建筑正面，再到邻近公园走走，看看整个旧建筑群的位置。"
+    },
+    "zone": "center",
+    "address": "San Juan de Dios, Centro",
+    "mapQuery": "Iglesia San Juan de Dios Orizaba",
+    "source": "https://www.orizaba.travel/wp-content/uploads/2025/06/MAPA-ORIZABA-2025.pdf#page=1",
+    "photo": {
+      "path": "/nearby/san-juan-de-dios.webp",
+      "source": "https://www.tripadvisor.com/Attraction_Review-g1082256-d12669065-Reviews-Iglesia_de_San_Juan_de_Dios-Orizaba_Central_Mexico_and_Gulf_Coast.html"
+    }
+  },
+  {
+    "slug": "templo-de-los-dolores",
+    "name": {
+      "es": "Templo de Nuestra Señora de los Dolores",
+      "en": "Church of Our Lady of Sorrows",
+      "zh": "苦难圣母教堂"
+    },
+    "description": {
+      "es": "Añade el templo de Los Dolores a la ruta de iglesias para mirar su fachada a ritmo de paseo. Para visitar el interior, prioriza los momentos sin celebraciones religiosas.",
+      "en": "Add Los Dolores to a church walk and take time with the street-facing façade. For a look inside, choose a time when there is no service.",
+      "zh": "沿老城教堂步行线来到苦难圣母教堂，可在街边慢慢看正立面。想入内参观，可避开宗教仪式时间。"
+    },
+    "zone": "center",
+    "address": "Templo de los Dolores, Orizaba",
+    "mapQuery": "Templo de los Dolores Orizaba",
+    "source": "https://www.orizaba.travel/wp-content/uploads/2025/06/MAPA-ORIZABA-2025.pdf#page=1",
+    "photo": {
+      "path": "/nearby/templo-de-los-dolores.webp",
+      "source": "https://www.meer.com/es/80381-un-sueno-magico-llamado-orizaba"
+    }
+  },
+  {
+    "slug": "museo-hoteleria-mexicana",
+    "name": {
+      "es": "Museo de la Hotelería Mexicana",
+      "en": "Mexican Hospitality Museum",
+      "zh": "墨西哥旅馆业博物馆"
+    },
+    "description": {
+      "es": "Empieza por la recepción recreada y fíjate en el mobiliario, los uniformes y las fotografías de los antiguos alojamientos. El museo cuenta cómo evolucionó el hospedaje desde el Mesón de San Juan, establecido en la ciudad en 1525.",
+      "en": "Start at the recreated reception desk and look for furniture, uniforms and photographs from earlier hotels. The museum traces the history of hospitality back to the Mesón de San Juan, established in the city in 1525.",
+      "zh": "先从复原的旅馆前台看起，再找旧旅馆的家具、制服和照片。馆内从 1525 年在当地设立的圣胡安客栈讲起，介绍墨西哥旅馆业的发展。"
+    },
+    "zone": "east",
+    "address": "Oriente 6 No. 660, entre Sur 13 y Sur 15",
+    "mapQuery": "Museo de la Hotelería Mexicana, Orizaba",
+    "source": "https://www.orizaba.travel/museo-hoteleria-mexicana/",
+    "photo": {
+      "path": "/nearby/museo-hoteleria-mexicana.webp",
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=2179"
+    }
+  },
+  {
+    "slug": "casa-de-las-leyendas",
+    "name": {
+      "es": "Casa de las Leyendas de Orizaba",
+      "en": "Orizaba House of Legends",
+      "zh": "奥里萨巴传说馆"
+    },
+    "description": {
+      "es": "El recorrido reúne relatos locales mediante escenas. Antes de entrar con niños pequeños, pregunta cómo se presentan las historias para decidir si el ambiente es apropiado para ellos.",
+      "en": "The visit brings local legends to life through staged scenes. With younger children, ask how the stories are presented so you can decide whether the atmosphere suits them.",
+      "zh": "馆内用布景讲述奥里萨巴的地方传说。带年幼孩子时，可以先问工作人员展览如何呈现，再决定孩子是否适合参观。"
+    },
+    "zone": "center",
+    "address": "Norte 1, entre Poniente 2 y Poniente 4",
+    "mapQuery": "Casa de las Leyendas Orizaba",
+    "source": "https://www.orizaba.travel/casa-de-las-leyendas/",
+    "photo": {
+      "path": "/nearby/casa-de-las-leyendas.webp",
+      "source": "https://x.com/Orizaba_PuebloM/status/935221137910280192"
+    }
+  },
+  {
+    "slug": "plaza-bicentenario",
+    "name": {
+      "es": "Plaza Bicentenario",
+      "en": "Bicentennial Plaza",
+      "zh": "二百周年广场"
+    },
+    "description": {
+      "es": "Utiliza la explanada como pausa en el paseo por el sector del río. Recorre su perímetro y conecta con el Paseo del Río si quieres seguir a pie por el corredor ribereño.",
+      "en": "Use the open square for a break on the river-side walk. Follow its perimeter, then join the River Walk if you want to stay close to the water.",
+      "zh": "走到河边街区时，可以在这座开阔广场稍作休息。沿广场外围走一圈，再接上河滨步道继续散步。"
+    },
+    "zone": "west",
+    "address": "Poniente 7, entre Sur 2 y Sur 8",
+    "mapQuery": "Plaza Bicentenario Orizaba",
+    "source": "https://www.orizaba.travel/wp-content/uploads/2025/06/MAPA-ORIZABA-2025.pdf#page=1",
+    "photo": {
+      "path": "/nearby/plaza-bicentenario.webp",
+      "source": "https://mindtrip.ai/attraction/orizaba-veracruz/plaza-bicentenario/at-73iPDMUL"
+    }
+  }
+]

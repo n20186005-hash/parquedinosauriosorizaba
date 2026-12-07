@@ -91,53 +91,6 @@ export default async function LocaleLayout({
     'es': 'es',
   };
 
-  // ============ Schema.org 结构化数据 ============
-  // 1) TouristAttraction：地理实体 + 坐标 + 图片 + @id（英语，面向知识图谱）
-  // 注意：页面展示的评分为 Google Maps 公开数据引用，不作为本站自行收集的
-  // AggregateRating 结构化数据输出，以符合 Google 结构化数据政策。
-  const selfUrlForSchema = `${SITE.baseUrl}/${locale}`;
-  const touristAttractionSchema = {
-    '@context': 'https://schema.org',
-    '@type': ['TouristAttraction', 'ThemePark'],
-    '@id': `${SITE.baseUrl}/#attraction`,
-    name: SITE.fullName,
-    alternateName: [
-      SITE.shortName,
-      `${SITE.city} ${SITE.fullName}`,
-      SITE.shortNameEn,
-    ],
-    description: `Comprehensive visitor guide to ${SITE.fullName} in ${SITE.city}, ${SITE.stateProvince}, ${SITE.country}.`,
-    url: selfUrlForSchema,
-    image: [SITE.heroImageUrl],
-    address: {
-      '@type': 'PostalAddress',
-      streetAddress: SITE.streetAddress,
-      addressLocality: SITE.city,
-      addressRegion: SITE.stateProvince,
-      postalCode: SITE.postalCode,
-      addressCountry: SITE.countryCode,
-    },
-    geo: {
-      '@type': 'GeoCoordinates',
-      latitude: SITE.latitude,
-      longitude: SITE.longitude,
-    },
-    hasMap: SITE.mapsShareUrl,
-    openingHoursSpecification: [
-      {
-        '@type': 'OpeningHoursSpecification',
-        dayOfWeek: ['Thursday', 'Friday', 'Saturday', 'Sunday'],
-        opens: '10:00',
-        closes: '22:00',
-      },
-    ],
-    sameAs: [
-      SITE.mapsShareUrl,
-      SITE.tourismUrl,
-      SITE.tourismParkPageUrl,
-    ],
-  };
-
   return (
     <html lang={langMap[locale] || 'zh-CN'} suppressHydrationWarning>
       <head>
@@ -194,15 +147,6 @@ export default async function LocaleLayout({
               })();
             `,
           }}
-        />
-
-        {/* ============ Schema.org JSON-LD ============
-             · TouristAttraction/ThemePark 实体标记（全站）
-             · FAQPage 仅在首页输出（见 FaqJsonLd 组件），
-               避免在隐私政策/条款等无 FAQ 正文的页面出现不匹配的富摘要 */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(touristAttractionSchema) }}
         />
       </head>
       <body className="min-h-screen">

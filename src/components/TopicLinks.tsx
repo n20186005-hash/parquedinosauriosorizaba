@@ -1,7 +1,6 @@
-'use client';
-
 import { useLocale } from 'next-intl';
 import { topicContent, TOPIC_SLUGS } from '@/lib/topics';
+import { NearbyLinks } from '@/components/NearbyLinks';
 import type { Locale } from '@/i18n/routing';
 
 const SECTION_LABELS: Record<Locale, string> = {
@@ -40,6 +39,7 @@ export default function TopicLinks() {
               </p>
             </a>
           ))}
+          <NearbyLinks locale={locale} />
         </div>
       </div>
     </section>

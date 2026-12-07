@@ -1,4 +1,5 @@
 import { setRequestLocale } from 'next-intl/server';
+import { SITE } from '@/lib/site-config';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import Intro from '@/components/Intro';
@@ -32,8 +33,52 @@ export default async function HomePage({
   const { locale } = await params;
   setRequestLocale(locale);
 
+  const selfUrlForSchema = `${SITE.baseUrl}/${locale}`;
+  const touristAttractionSchema = {
+    '@context': 'https://schema.org',
+    '@type': ['TouristAttraction', 'ThemePark'],
+    '@id': `${SITE.baseUrl}/#attraction`,
+    name: SITE.fullName,
+    alternateName: [
+      SITE.shortName,
+      `${SITE.city} ${SITE.fullName}`,
+      SITE.shortNameEn,
+    ],
+    description: `Comprehensive visitor guide to ${SITE.fullName} in ${SITE.city}, ${SITE.stateProvince}, ${SITE.country}.`,
+    url: selfUrlForSchema,
+    image: [SITE.heroImageUrl],
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: SITE.streetAddress,
+      addressLocality: SITE.city,
+      addressRegion: SITE.stateProvince,
+      postalCode: SITE.postalCode,
+      addressCountry: SITE.countryCode,
+    },
+    geo: {
+      '@type': 'GeoCoordinates',
+      latitude: SITE.latitude,
+      longitude: SITE.longitude,
+    },
+    hasMap: SITE.mapsShareUrl,
+    openingHoursSpecification: [
+      {
+        '@type': 'OpeningHoursSpecification',
+        dayOfWeek: ['Thursday', 'Friday', 'Saturday', 'Sunday'],
+        opens: '10:00',
+        closes: '22:00',
+      },
+    ],
+    sameAs: [
+      SITE.mapsShareUrl,
+      SITE.tourismUrl,
+      SITE.tourismParkPageUrl,
+    ],
+  };
+
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(touristAttractionSchema) }} />
       <FaqJsonLd />
       <Header />
       <main>
