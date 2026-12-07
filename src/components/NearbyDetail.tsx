@@ -10,7 +10,7 @@ const copy = {
   es: {
     home: 'Inicio', plan: 'Qué ver y cómo organizar la visita', info: 'Información práctica',
     location: 'Ubicación', operator: 'Administración', hours: 'Horario', price: 'Entrada',
-    source: 'Información turística municipal', photo: 'Fuente de la foto', transport: 'Cómo llegar',
+    source: 'Fuente para la visita', photo: 'Fuente de la foto', transport: 'Cómo llegar',
     map: 'Abrir ubicación en Google Maps', reviews: 'Opiniones de visitantes',
     readReviews: 'Consultar puntuación y reseñas en Google Maps', related: 'Más paradas en este recorrido',
     faq: 'Preguntas frecuentes', arrival: '¿Dónde queda la entrada o el punto de visita?',
@@ -21,7 +21,7 @@ const copy = {
   en: {
     home: 'Home', plan: 'What to see and how to visit', info: 'Visitor information',
     location: 'Location', operator: 'Operator', hours: 'Hours', price: 'Admission',
-    source: 'Municipal visitor information', photo: 'Photo source', transport: 'Getting there',
+    source: 'Visitor information source', photo: 'Photo source', transport: 'Getting there',
     map: 'Open location in Google Maps', reviews: 'Visitor reviews',
     readReviews: 'See the rating and reviews on Google Maps', related: 'More stops on this route',
     faq: 'Frequently asked questions', arrival: 'Where is the entrance or visitor area?',
@@ -32,7 +32,7 @@ const copy = {
   zh: {
     home: '首页', plan: '看点与游览建议', info: '基本信息',
     location: '位置', operator: '管理主体', hours: '开放时间', price: '门票',
-    source: '市政旅游资料', photo: '照片来源', transport: '交通方式',
+    source: '游览资料来源', photo: '照片来源', transport: '交通方式',
     map: '在 Google 地图上查看位置', reviews: '游客评价',
     readReviews: '查看 Google 地图评分和评论', related: '同线路其他景点',
     faq: '常见问题', arrival: '入口或游览点在哪里？',
@@ -88,7 +88,7 @@ export default function NearbyDetail({ locale, place }: { locale: Locale; place:
         image: new URL(place.photo.path, SITE.baseUrl).href,
         address: {
           '@type': 'PostalAddress', streetAddress: place.address,
-          addressLocality: 'Orizaba', addressRegion: 'Veracruz', addressCountry: 'MX',
+          addressLocality: place.locality ?? SITE.city, addressRegion: 'Veracruz', addressCountry: 'MX',
         },
       },
       {

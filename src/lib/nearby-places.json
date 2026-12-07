@@ -649,5 +649,49 @@
       "path": "/nearby/plaza-bicentenario.webp",
       "source": "https://mindtrip.ai/attraction/orizaba-veracruz/plaza-bicentenario/at-73iPDMUL"
     }
+  },
+  {
+    "slug": "puente-metlac",
+    "locality": "Fortín de las Flores",
+    "name": {
+      "es": "Antiguo Puente de Metlac",
+      "en": "Historic Metlac Railway Bridge",
+      "zh": "梅特拉克旧铁路桥"
+    },
+    "description": {
+      "es": "Dedica esta parada al antiguo trazado ferroviario que cruza la Barranca de Metlac. Desde Fortín, localiza el acceso a la antigua vía y comprueba las condiciones del recorrido antes de avanzar. La fotografía muestra el puente histórico, no el puente carretero de la autopista.",
+      "en": "Follow the former railway alignment through the Metlac ravine. From Fortín, locate the old railway access and check trail conditions before setting out. The photo shows the historic railway bridge, distinct from the motorway bridge.",
+      "zh": "沿旧墨西哥铁路了解梅特拉克峡谷的铁路遗产。从福尔廷出发，先确认旧铁路步道的入口和路况。照片所示为旧铁路桥，与高速公路桥是两座不同的桥。"
+    },
+    "zone": "regional",
+    "address": "Antigua vía del Ferrocarril Mexicano, tramo Sumidero–Fortín",
+    "mapQuery": "Antiguo Puente de Metlac, Fortín de las Flores",
+    "source": "https://www.veracruz.mx/atractivos.php?Municipio=68",
+    "photo": {
+      "path": "/nearby/puente-metlac.webp",
+      "source": "https://lugares.inah.gob.mx/es/node/6152"
+    }
+  },
+  {
+    "slug": "ex-fabrica-textil-rio-blanco",
+    "locality": "Río Blanco",
+    "name": {
+      "es": "Ex Fábrica Textil de Río Blanco",
+      "en": "Former Río Blanco Textile Mill",
+      "zh": "里奥布兰科旧纺织厂"
+    },
+    "description": {
+      "es": "Observa el conjunto fabril desde Avenida Veracruz. El complejo industrial de finales del siglo XIX ayuda a situar el movimiento obrero del 7 de enero de 1907. Planifica la visita desde la vía pública y consulta los anuncios locales si buscas una actividad dentro del recinto.",
+      "en": "View the mill complex from Avenida Veracruz. The late nineteenth-century factory provides context for the labor protests of January 7, 1907. Plan to see it from the public street and check local listings for any events inside the grounds.",
+      "zh": "沿韦拉克鲁斯大道观察纺织厂旧址。厂区建于十九世纪末，是了解 1907 年 1 月 7 日工人运动的实地参照。按公共道路外观参观来安排行程，厂区内活动查看当地公告。"
+    },
+    "zone": "regional",
+    "address": "Avenida Veracruz 34, Río Blanco",
+    "mapQuery": "Ex Fábrica Textil de Río Blanco, Río Blanco",
+    "source": "https://www.veracruz.gob.mx/desarrollosocial/wp-content/uploads/sites/12/2025/08/Gaceta-Oficial-PMDU-Rio-Blanco.pdf#page=249",
+    "photo": {
+      "path": "/nearby/ex-fabrica-textil-rio-blanco.webp",
+      "source": "https://www.ubaye.com/decouvrez/ubaye-mexique/les-barcelonnettes-au-mexique/"
+    }
   }
 ]

@@ -57,6 +57,11 @@ export const zoneTransport: Record<string, Localized> = {
     en: 'For the river corridor, use Plaza Pichucalco as a landmark. Follow the separate map pins for the hillside and canyon entrances.',
     zh: '去河滨一带可把皮丘卡尔科广场作为参照。前往山坡或峡谷时，分别按地图查找各自入口。',
   },
+  regional: {
+    es: 'Desde Orizaba, usa el nombre del municipio y el del sitio al solicitar un taxi. Organiza el regreso antes de salir del centro de Fortín o Río Blanco.',
+    en: 'From Orizaba, give your taxi driver the municipality and site name. Arrange the return before leaving central Fortín or Río Blanco.',
+    zh: '从奥里萨巴搭出租车时，同时报出市镇名和景点名。离开福尔廷或里奥布兰科镇中心前，先安排返程。',
+  },
   north: {
     es: 'Mercado Cerritos y Aeroparque tienen paradas propias del autobús municipal Gallo. Para un taxi, indica cuál de las dos paradas es tu destino.',
     en: 'Cerritos Market and Aeroparque each have a municipal Gallo bus stop. If taking a taxi, give the driver your specific destination.',

@@ -9,6 +9,7 @@ export const zones = {
   east: { es: 'Circuito familiar y cultural del este', en: 'East-side family and culture circuit', zh: '东区亲子与文化线路' },
   center: { es: 'Centro histórico', en: 'Historic center', zh: '历史城区' },
   west: { es: 'Ribera y cerro', en: 'River and hillside', zh: '河岸与山地' },
+  regional: { es: 'Patrimonio ferroviario e industrial del valle', en: 'Rail and industrial heritage of the valley', zh: '山谷铁路与工业遗产' },
   north: { es: 'Cerritos y zona norte', en: 'Cerritos and the north side', zh: '塞里托斯与北区' },
 } as const;
 
