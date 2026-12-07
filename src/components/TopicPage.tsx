@@ -1,3 +1,4 @@
+import { useTranslations } from 'next-intl';
 import ParkVisitFacts from './ParkVisitFacts';
 import { NearbyLinks } from './NearbyLinks';
 import { SITE } from '@/lib/site-config';
@@ -20,6 +21,7 @@ export default function TopicPage({
   locale: Locale;
   children?: ReactNode;
 }) {
+  const ui = useTranslations('ui');
   const content = topicContent[slug][locale];
   const baseUrl = SITE.baseUrl;
   const selfUrl = `${baseUrl}/${locale}/${slug}`;
@@ -78,7 +80,7 @@ export default function TopicPage({
         style={{ background: 'var(--bg-secondary)' }}
       >
         <div className="max-w-4xl mx-auto">
-          <nav className="text-sm mb-4" style={{ color: 'var(--text-muted)' }} aria-label="Breadcrumb">
+          <nav className="text-sm mb-4" style={{ color: 'var(--text-muted)' }} aria-label={ui('breadcrumb')}>
             <a href={homeUrl} className="hover:underline" style={{ color: 'var(--accent)' }}>
               {HOME_LABELS[locale]}
             </a>
@@ -129,7 +131,7 @@ export default function TopicPage({
             className="font-display text-2xl sm:text-3xl font-semibold mb-4"
             style={{ color: 'var(--text-primary)' }}
           >
-            FAQ
+            {ui('faq')}
           </h2>
           <div className="w-12 h-0.5 mb-6" style={{ background: 'var(--accent)' }} />
           <div className="space-y-4">

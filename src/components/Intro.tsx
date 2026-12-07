@@ -2,6 +2,7 @@ import { useTranslations, useMessages } from 'next-intl';
 
 export default function Intro() {
   const t = useTranslations('intro');
+  const ui = useTranslations('ui');
   const tOff = useTranslations('footer');
   const messages = useMessages() as any;
   const items: string[] = messages?.intro?.visitGuide?.items || [];
@@ -20,7 +21,7 @@ export default function Intro() {
     <section className="section-padding">
       <div className="max-w-4xl mx-auto">
         {/* 地理归属层级（面包屑）：全称 → 城市 → 州 → 国家 */}
-        <nav aria-label="Breadcrumb" className="mb-3 text-xs sm:text-sm" style={{ color: 'var(--text-muted)' }}>
+        <nav aria-label={ui('breadcrumb')} className="mb-3 text-xs sm:text-sm" style={{ color: 'var(--text-muted)' }}>
           <ol className="flex flex-wrap items-center gap-x-2 gap-y-1">
             {locationChain.map((item, i) => (
               <li key={i} className="flex items-center gap-2">

@@ -1,7 +1,7 @@
 'use client';
 
-import { useLocale } from 'next-intl';
-import { usePathname, routing, Link } from '@/i18n/routing';
+import { useLocale, useTranslations } from 'next-intl';
+import { usePathname, routing } from '@/i18n/routing';
 import { useState, useRef, useEffect } from 'react';
 
 const labels: Record<string, string> = {
@@ -12,6 +12,7 @@ const labels: Record<string, string> = {
 
 export default function LanguageToggle() {
   const locale = useLocale();
+  const t = useTranslations('ui');
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
@@ -35,7 +36,8 @@ export default function LanguageToggle() {
           background: 'var(--tag-bg)',
           color: 'var(--tag-text)',
         }}
-        aria-label="Switch language"
+        aria-label={t('language')}
+        aria-expanded={open}
       >
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           <circle cx="12" cy="12" r="10"/>
@@ -54,12 +56,13 @@ export default function LanguageToggle() {
           style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)' }}
         >
           {routing.locales.map((loc) => (
-            <button
+            <a
               key={loc}
-              onClick={() => {
-                setOpen(false);
-                window.location.href = `/${loc}${pathname === '/' ? '' : pathname}`;
-              }}
+              href={`/${loc}${pathname === '/' ? '' : pathname}`}
+              hrefLang={loc}
+              lang={loc}
+              aria-current={loc === locale ? 'page' : undefined}
+              onClick={() => setOpen(false)}
               className="w-full text-left px-4 py-2.5 text-sm transition-colors cursor-pointer"
               style={{
                 color: loc === locale ? 'var(--accent)' : 'var(--text-primary)',
@@ -72,7 +75,7 @@ export default function LanguageToggle() {
               }}
             >
               {labels[loc]}
-            </button>
+            </a>
           ))}
         </div>
       )}

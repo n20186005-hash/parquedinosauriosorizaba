@@ -737,5 +737,15 @@
     ],
     "guideTitle": "Visitor Guide Tip",
     "guideContent": "When visiting, you can start with the **main exhibition area** to admire realistic dinosaur models; then participate in activities such as archaeological digging in the **interactive experience zone**; next, have a meal and rest at the **rest area**; finally, select dinosaur-themed souvenirs at the **souvenir shop** to leave wonderful memories."
+  },
+  "ui": {
+    "language": "Switch language",
+    "theme": "Toggle theme",
+    "breadcrumb": "Breadcrumb",
+    "faq": "Frequently asked questions",
+    "closePhoto": "Close photo viewer",
+    "previousPhoto": "Previous photo",
+    "nextPhoto": "Next photo",
+    "photoAlt": "Photo {number} of {name}, {city}"
   }
 }

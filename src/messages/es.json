@@ -737,5 +737,15 @@
     ],
     "guideTitle": "Consejo de Guía para Visitantes",
     "guideContent": "Al visitar, puedes comenzar con el **área de exhibición principal** para admirar modelos realistas de dinosaurios; luego participa en actividades como excavaciones arqueológicas en la **zona de experiencia interactiva**; a continuación, come y descansa en el **área de descanso**; finalmente, selecciona recuerdos con tema de dinosaurios en la **tienda de recuerdos** para dejar maravillosos recuerdos."
+  },
+  "ui": {
+    "language": "Cambiar idioma",
+    "theme": "Cambiar tema",
+    "breadcrumb": "Ruta de navegación",
+    "faq": "Preguntas frecuentes",
+    "closePhoto": "Cerrar visor de fotos",
+    "previousPhoto": "Foto anterior",
+    "nextPhoto": "Siguiente foto",
+    "photoAlt": "Foto {number} de {name}, {city}"
   }
 }
