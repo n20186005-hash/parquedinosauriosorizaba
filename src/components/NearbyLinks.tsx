@@ -1,5 +1,5 @@
 import type { Locale } from '@/i18n/routing';
-import { nearbyPath, type NearbyPlace } from '@/lib/nearby';
+import { nearbyPath, nearbyPlaces, type NearbyPlace } from '@/lib/nearby';
 
 export const nearbyLabel = {
   es: 'Qué visitar cerca en Orizaba',
@@ -28,5 +28,21 @@ export function PlaceCards({ locale, places }: { locale: Locale; places: NearbyP
         </li>
       ))}
     </ul>
+  );
+}
+
+
+const featuredSlugs = ['casavegas', 'poliforum-mier-y-pesado', 'paseo-del-rio', 'palacio-de-hierro', 'puente-metlac', 'ex-fabrica-textil-rio-blanco'];
+
+export function NearbyHomeSection({ locale }: { locale: Locale }) {
+  const featured = nearbyPlaces.filter((place) => featuredSlugs.includes(place.slug));
+  return (
+    <section id="nearby" className="section-padding" style={{ background: 'var(--bg-secondary)' }}>
+      <div className="mx-auto max-w-4xl">
+        <h2 className="font-display mb-5 text-3xl font-semibold sm:text-4xl">{nearbyLabel[locale]}</h2>
+        <PlaceCards locale={locale} places={featured} />
+        <div className="mt-4"><NearbyLinks locale={locale} /></div>
+      </div>
+    </section>
   );
 }

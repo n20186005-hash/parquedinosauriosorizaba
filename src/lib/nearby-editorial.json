@@ -1,0 +1,398 @@
+{
+  "casavegas": {
+    "about": {
+      "es": "El conjunto recrea un castillo medieval como parque temático. Las torres, las almenas y las portadas ordenan un recorrido familiar por patios y juegos.",
+      "en": "The theme park recreates a medieval castle. Towers, battlements and gateways organize the courtyards and family activities.",
+      "zh": "园区用塔楼、城垛与门洞重现中世纪城堡的空间层次，庭院连接各项亲子活动。"
+    },
+    "walk": {
+      "es": "Entra por Cri-Cri y recorre primero el patio. Desde la zona peatonal de la entrada, encuadra las torres a ambos lados del portón.",
+      "en": "Enter from Cri-Cri and cross the main courtyard first. From the pedestrian entrance, frame the gateway between the towers.",
+      "zh": "从克里克里大道进园，先走主庭院。回到入口步行区，可把大门和两侧塔楼放在同一画面。"
+    }
+  },
+  "parque-de-las-sonrisas": {
+    "about": {
+      "es": "La ciudad infantil usa edificios a escala reducida para representar oficios y servicios cotidianos. Su pequeño entramado de calles es parte de la experiencia de juego.",
+      "en": "The children's town uses scaled-down buildings to represent everyday jobs and public services. Its miniature streets are part of the play experience.",
+      "zh": "儿童城用缩小的街道和建筑呈现日常职业与公共服务，街巷本身就是体验的一部分。"
+    },
+    "walk": {
+      "es": "Da una vuelta por las fachadas antes de elegir una actividad. Para fotografiar la escala de las construcciones, usa una esquina despejada y evita incluir a otros niños.",
+      "en": "Walk past the façades before choosing an activity. Photograph the miniature buildings from a clear corner and keep other children out of the frame.",
+      "zh": "先沿街走一圈再选体验项目。从空旷街角拍小型建筑，避开其他孩子的正脸。"
+    }
+  },
+  "planetario": {
+    "about": {
+      "es": "El recorrido combina divulgación astronómica y proyecciones bajo una cúpula digital. La curvatura de la sala permite observar el cielo por encima de todo el público.",
+      "en": "Astronomy exhibits accompany screenings beneath a digital dome. Its curved surface carries the sky above the audience.",
+      "zh": "天文展览与数字球幕放映相结合，弧形屏幕把天空铺到观众头顶。"
+    },
+    "walk": {
+      "es": "Llega por avenida Cri-Cri y consulta la próxima función antes de recorrer las salas. Haz las fotos en el vestíbulo o el exterior y guarda el móvil durante la proyección.",
+      "en": "Arrive via Avenida Cri-Cri and check the next screening before touring the exhibits. Take photos in the lobby or outside and put your phone away during the show.",
+      "zh": "从克里克里大道抵达后先查下一场放映，再逛展区。在大厅或馆外拍照，放映期间收好手机。"
+    }
+  },
+  "ojo-de-agua": {
+    "about": {
+      "es": "Los manantiales de Escamela alimentan esta laguna, donde la orilla y las áreas de baño son el centro de la visita. El relieve de la ladera explica el papel del agua en el paisaje local.",
+      "en": "Springs from Escamela feed the lagoon. The waterfront and bathing areas show how water shapes this hillside landscape.",
+      "zh": "埃斯卡梅拉山泉汇入潟湖，岸边步道与戏水区是主要看点，山坡地形也解释了泉水为何在这里汇集。"
+    },
+    "walk": {
+      "es": "Entra desde Calle 1 y recorre primero el borde peatonal. Busca una vista oblicua desde la orilla para incluir el agua y la ladera sin acercarte al borde mojado.",
+      "en": "Enter from Calle 1 and follow the pedestrian edge first. Photograph the water and hillside diagonally from a dry section of shore.",
+      "zh": "从一街进入，先走岸边步行区。站在干燥岸段斜拍，把水面与山坡一起收入画面。"
+    }
+  },
+  "poliforum-mier-y-pesado": {
+    "about": {
+      "es": "La Fundación Mier y Pesado levantó el conjunto entre 1936 y 1944. Su antigua función asistencial da contexto a los patios y alas que hoy reciben exposiciones y museos.",
+      "en": "The Mier y Pesado Foundation built the complex between 1936 and 1944. Its earlier welfare role gives context to the wings and courtyards now used for museums and exhibitions.",
+      "zh": "米耶尔与佩萨多基金会于 1936 至 1944 年间建成这组建筑。了解其早期慈善用途，再看今天容纳展厅和博物馆的庭院与侧翼。"
+    },
+    "walk": {
+      "es": "Desde Oriente 6, cruza los jardines hacia la escalinata y elige las salas antes de entrar. El eje central del jardín deja ver la simetría de la fachada.",
+      "en": "From Oriente 6, cross the gardens to the steps and choose which galleries to visit. The central garden axis gives a clear view of the symmetrical façade.",
+      "zh": "从东方六街穿过花园到台阶，进楼前先选想看的展馆。花园中轴适合拍摄对称的建筑正面。"
+    }
+  },
+  "museo-de-arte-del-estado": {
+    "about": {
+      "es": "El museo ocupa el antiguo Oratorio de San Felipe Neri. El patio y sus arcadas sitúan las colecciones de pintura dentro de un inmueble de origen religioso.",
+      "en": "The museum occupies the former Oratory of San Felipe Neri. Its courtyard and arcades frame painting collections inside a building with religious origins.",
+      "zh": "韦拉克鲁斯州立艺术馆设于原圣费利佩·内里祈祷所，庭院与拱廊保留了宗教建筑的空间尺度。"
+    },
+    "walk": {
+      "es": "Entra por Oriente 4, detente en el patio y decide el orden de las salas. Fotografía las arcadas desde una esquina del patio cuando esté permitido.",
+      "en": "Enter from Oriente 4, pause in the courtyard and decide which galleries to see. Where photography is permitted, use a courtyard corner to frame the arcades.",
+      "zh": "从东方四街进入，在庭院停留后再选展室顺序。允许拍照时，可从庭院角落取景，让拱廊形成连续的线条。"
+    }
+  },
+  "santuario-de-la-concordia": {
+    "about": {
+      "es": "El santuario y el antiguo oratorio forman un conjunto religioso histórico en el este del centro. Lee primero la portada de la iglesia y después la relación con el antiguo recinto vecino.",
+      "en": "The sanctuary and former oratory form a historic religious complex in the eastern part of downtown. Look at the church portal before comparing the two buildings.",
+      "zh": "圣殿和旧祈祷所组成老城东侧的历史宗教建筑群。先看教堂门廊，再对照相邻旧院落的尺度。"
+    },
+    "walk": {
+      "es": "Usa la plaza como punto de partida, cruza hacia la portada y sigue al museo estatal si está abierto. Fotografía desde el espacio peatonal sin interrumpir la entrada de fieles.",
+      "en": "Start in the square, cross toward the portal and continue to the state museum if open. Shoot from the pedestrian area without blocking worshippers.",
+      "zh": "从广场出发走向教堂正门，州立艺术馆开放时可接着参观。拍摄时留在步行区，给进出礼拜的人留出通道。"
+    }
+  },
+  "mercado-cerritos": {
+    "about": {
+      "es": "Cerritos muestra la vida comercial del norte de Orizaba. Las zonas de abasto y comida preparada permiten observar cómo cambia el mercado a lo largo de la mañana.",
+      "en": "Cerritos shows everyday commerce in northern Orizaba. Its produce and prepared-food areas have different rhythms over the course of the morning.",
+      "zh": "塞里托斯市场体现奥里萨巴北区的日常商业，生鲜摊区和熟食区在一上午呈现不同节奏。"
+    },
+    "walk": {
+      "es": "Baja en la parada del mercado y recorre primero los pasillos de abasto. Pregunta antes de fotografiar un puesto y toma la vista general desde el acceso.",
+      "en": "Get off at the market stop and start in the produce aisles. Ask before photographing individual stalls and take your wide shot from the entrance.",
+      "zh": "在市场站下车，先逛生鲜摊道。特写某家摊位前先征得同意，市场全景可在入口拍。"
+    }
+  },
+  "aeroparque": {
+    "about": {
+      "es": "El Boeing 727 reutilizado como espacio de visita es la pieza central del aeroparque. Verlo desde el suelo permite comparar el fuselaje, la cola y la disposición de los motores.",
+      "en": "A Boeing 727 adapted for visitors is the center of Aeroparque. From ground level you can compare the fuselage, tail and engine arrangement.",
+      "zh": "波音 727 客机经改造成为航空公园的核心展品。从地面观察，可把机身、尾翼和发动机布局连起来看。"
+    },
+    "walk": {
+      "es": "Llega por Norte 2 y rodea el avión por las zonas habilitadas antes de consultar la entrada al interior. Fotografía en diagonal desde delante del morro para incluir el ala.",
+      "en": "Arrive via Norte 2 and circle the aircraft on designated paths before checking interior access. Shoot diagonally from ahead of the nose to include a wing.",
+      "zh": "从北二街抵达，先沿开放路线绕机身，再询问机舱参观。从机头前侧斜拍，可同时容纳机头与一侧机翼。"
+    }
+  },
+  "biori": {
+    "about": {
+      "es": "Este jardín botánico organiza la visita por espacios vegetales temáticos. El cambio entre senderos sombreados y claros permite apreciar la estructura del jardín y las diferencias entre sus plantaciones.",
+      "en": "This botanical garden is laid out as a series of themed planting areas. Moving between shaded paths and clearings reveals the planting and layout.",
+      "zh": "植物园用不同主题的植栽组织参观，沿树荫步道走到开阔处，可以看清各区植物组合和园路布局。"
+    },
+    "walk": {
+      "es": "Entra por avenida de las Palmas y recorre los senderos señalizados. Para fotos de hojas y flores, aprovecha la sombra y mantente en el camino.",
+      "en": "Enter from Avenida de las Palmas and follow the signposted paths. Use the shade for close-ups of plants while staying on the path.",
+      "zh": "从棕榈大道进园，沿指示步道走。树荫下适合拍叶片与花朵，取景时留在步道上。"
+    }
+  },
+  "paseo-del-rio": {
+    "about": {
+      "es": "El paseo convierte el cauce del río Orizaba en un corredor peatonal. Los puentes permiten comparar el nivel de la calle con el recorrido junto al agua.",
+      "en": "The River Walk turns the Orizaba River into a pedestrian corridor. Bridges let you compare street level with the lower path beside the water.",
+      "zh": "河滨步道沿奥里萨巴河展开，桥梁把街面和临水低位步道联系起来。"
+    },
+    "walk": {
+      "es": "Baja desde Plaza Pichucalco y elige un tramo de ida y vuelta antes de alejarte. Desde un puente peatonal, encuadra la curva del río y la senda.",
+      "en": "Descend from Plaza Pichucalco and choose an out-and-back stretch before going far. Frame the river bend and path from a pedestrian bridge.",
+      "zh": "从皮丘卡尔科广场下到河边，先选一段适合原路往返的路。从人行桥上可同时拍到河道转弯和沿岸小路。"
+    }
+  },
+  "teleferico": {
+    "about": {
+      "es": "El teleférico conecta el centro con el Cerro del Borrego. Durante el ascenso se abren vistas del trazado urbano, el río y las laderas del valle.",
+      "en": "The cable car connects downtown with Cerro del Borrego. The ascent reveals the street grid, river and slopes around the valley.",
+      "zh": "缆车连接老城与博雷戈山。上升途中，街区格局、河道和山谷两侧逐渐展开。"
+    },
+    "walk": {
+      "es": "Ve a la estación inferior en Plaza Pichucalco y confirma el descenso antes de subir. Para una vista sin reflejos del vidrio, usa el mirador de la cima.",
+      "en": "Go to the lower station at Plaza Pichucalco and confirm your return before boarding. Use the summit viewpoint to photograph the valley without window reflections.",
+      "zh": "到皮丘卡尔科广场下站，乘车前确认返程。想拍无玻璃反光的山谷全景，可等到山顶观景台。"
+    }
+  },
+  "cerro-del-borrego": {
+    "about": {
+      "es": "Además del mirador sobre Orizaba, el cerro recuerda el combate de 1862 entre fuerzas mexicanas y francesas. El relieve ayuda a entender el valor estratégico de la cima.",
+      "en": "The hill overlooks Orizaba and recalls the 1862 engagement between Mexican and French forces. Its terrain helps explain the tactical importance of the summit.",
+      "zh": "博雷戈山俯瞰奥里萨巴，也关联 1862 年墨法交战。从山顶往下看，更容易理解这块高地的作用。"
+    },
+    "walk": {
+      "es": "Desde la llegada del teleférico, visita primero el mirador y después los puntos históricos señalizados. Usa la plataforma para fotografiar el caserío, con el valle como fondo.",
+      "en": "From the cable-car arrival point, start at the viewpoint and continue to marked historic stops. Use the platform for a city photograph framed by the valley.",
+      "zh": "从缆车上站先到观景台，再看有标识的历史点位。在平台上以山谷为背景拍城镇全貌。"
+    }
+  },
+  "tobogan-de-la-montana": {
+    "about": {
+      "es": "El tobogán se apoya en la pendiente de Escamela. El trazado del carril muestra cómo la atracción usa el desnivel del terreno en sus curvas.",
+      "en": "The mountain coaster uses the slope of Escamela. The bends in the track show how the ride follows the terrain.",
+      "zh": "山地滑车依埃斯卡梅拉山坡布置，轨道的弯道直观呈现高差如何融入路线。"
+    },
+    "walk": {
+      "es": "Llega a la taquilla de Privada de Circunvalación y pregunta por los requisitos antes de hacer fila. Si acompañas a alguien, fotografía desde la zona permitida junto a la salida.",
+      "en": "Go to the ticket office on Privada de Circunvalación and check ride requirements before queuing. If watching, take photos from the designated area near the exit.",
+      "zh": "到环城支路售票处，排队前先确认乘坐条件。陪同者可在出口附近的指定区域拍摄。"
+    }
+  },
+  "500-escalones": {
+    "about": {
+      "es": "La escalinata salva el desnivel de la barranca y acerca al paisaje de la cascada del Elefante. Los descansos permiten leer la profundidad del terreno por etapas.",
+      "en": "The stairway descends the ravine toward the landscape around Elephant Falls. Landings reveal the depth of the terrain in stages.",
+      "zh": "台阶沿峡谷高差下降，通往大象瀑布一带。沿途平台能让人分段观察峡谷深度。"
+    },
+    "walk": {
+      "es": "Localiza el acceso marcado en la autopista antes de llegar. Baja solo la distancia que puedas volver a subir y usa un descanso amplio para fotografiar la garganta.",
+      "en": "Locate the signed highway access before leaving. Descend only as far as you can comfortably climb back and use a broad landing for a ravine photo.",
+      "zh": "出发前找准公路旁有标识的入口。下行时为爬回留足体力，在较宽的平台取景拍峡谷。"
+    }
+  },
+  "palacio-municipal": {
+    "about": {
+      "es": "El edificio de 1905 alberga el mural de José Clemente Orozco. El patio y las galerías permiten distinguir el inmueble cívico de las salas con acceso turístico.",
+      "en": "The 1905 building houses a mural by José Clemente Orozco. Its courtyard and galleries help distinguish the civic building from its visitor exhibitions.",
+      "zh": "1905 年的市政宫保存何塞·克莱门特·奥罗斯科壁画。庭院与廊道把市政建筑和对游客开放的展室联系起来。"
+    },
+    "walk": {
+      "es": "Entra por Colón Poniente y pregunta por el acceso al mural. Desde el patio, alinea los arcos en diagonal para mostrar la profundidad de las galerías.",
+      "en": "Enter on Colón Poniente and ask how to see the mural. From the courtyard, frame the arches diagonally to show the galleries' depth.",
+      "zh": "从科隆西街进入，先询问壁画参观入口。从庭院侧向取景，可拍出廊道拱券的纵深。"
+    }
+  },
+  "ex-convento-san-jose": {
+    "about": {
+      "es": "El antiguo convento conserva la organización de un recinto religioso alrededor de patios y corredores. La repetición de los arcos ayuda a entender su distribución original.",
+      "en": "The former convent retains the organization of a religious complex around courtyards and corridors. Repeating arches make its original layout legible.",
+      "zh": "旧修道院保留以庭院和走廊组织空间的格局，连续拱券有助于辨认建筑原来的分区。"
+    },
+    "walk": {
+      "es": "Empieza en la entrada de visitantes y recorre el claustro antes de las salas. Desde una esquina del patio, aprovecha la luz lateral para marcar cada arco.",
+      "en": "Start at the visitor entrance and walk the cloister before entering the galleries. Use side light from a courtyard corner to bring out the individual arches.",
+      "zh": "从游客入口进院，先绕回廊再看展室。从庭院角落借侧光拍摄，每道拱券的轮廓更清楚。"
+    }
+  },
+  "alameda": {
+    "about": {
+      "es": "La alameda es un paseo público arbolado dedicado a Francisco Gabilondo Soler. Las avenidas de sombra y los espacios de estancia marcan un ritmo distinto al de las calles del centro.",
+      "en": "The Alameda is a tree-lined public promenade dedicated to Francisco Gabilondo Soler. Shaded paths and places to sit give it a slower pace than downtown streets.",
+      "zh": "这座林荫公园纪念弗朗西斯科·加维隆多·索莱尔。成排树荫与休憩区让游览节奏比老城街道更慢。"
+    },
+    "walk": {
+      "es": "Entra por Colón Poniente y recorre el eje arbolado antes de rodear el parque. Haz una foto a lo largo de la avenida para captar la perspectiva de los árboles.",
+      "en": "Enter from Colón Poniente and follow the main avenue before looping around. Photograph along the avenue to capture the perspective of the trees.",
+      "zh": "从科隆西街入园，先走林荫主路再绕一圈。沿主路纵向取景，能拍出树列的透视。"
+    }
+  },
+  "palacio-de-hierro": {
+    "about": {
+      "es": "El palacio se distingue por su estructura metálica prefabricada. Observa las uniones, pilares y galerías que articulan la fachada y dan escala al antiguo edificio municipal.",
+      "en": "The palace is distinguished by its prefabricated metal structure. Look at the joints, columns and galleries that shape the former municipal building.",
+      "zh": "铁宫最鲜明的特征是预制金属骨架。观察节点、立柱和外廊，便能理解这座旧市政建筑如何组装成形。"
+    },
+    "walk": {
+      "es": "Llega desde Madero Norte y rodea el exterior antes de elegir un museo. Desde la acera opuesta, prueba una vista oblicua que incluya las dos alas.",
+      "en": "Approach from Madero Norte and walk around the exterior before choosing a museum. From the opposite pavement, try an angled view that captures both wings.",
+      "zh": "从马德罗北街抵达，先绕外观看结构，再选择馆内展览。从对侧人行道斜拍，可纳入两侧翼楼。"
+    }
+  },
+  "catedral-san-miguel": {
+    "about": {
+      "es": "La catedral forma con Parque Castillo uno de los conjuntos cívico-religiosos del centro. La plaza permite leer de frente la portada y la altura de sus torres.",
+      "en": "Together with Parque Castillo, the cathedral anchors the historic civic and religious center. The square gives a direct view of the portal and towers.",
+      "zh": "圣米格尔主教座堂与卡斯蒂略广场共同构成老城的宗教和公共空间。从广场正面能看清门廊与塔楼的高低关系。"
+    },
+    "walk": {
+      "es": "Empieza en Parque Castillo, acerca la vista a la portada y entra solo si la actividad litúrgica lo permite. Fotografía desde la plaza sin bloquear el paso.",
+      "en": "Start in Parque Castillo, walk up to the portal and enter when services allow. Photograph from the square without blocking its paths.",
+      "zh": "从卡斯蒂略广场走向正门，遇到礼拜时按现场安排。拍正面可退回广场，并避开主要通道。"
+    }
+  },
+  "parque-castillo": {
+    "about": {
+      "es": "La plaza organiza el encuentro entre la catedral, el teatro y los comercios del centro. Sus áreas de estancia permiten observar el cambio de escala entre los edificios monumentales y la calle.",
+      "en": "The square brings together the cathedral, theater and downtown shops. Its seating areas show how the monumental buildings meet the surrounding streets.",
+      "zh": "广场把主教座堂、剧院和老城商铺串在一起。在休憩区停一停，可以观察公共建筑与沿街店铺的尺度差异。"
+    },
+    "walk": {
+      "es": "Entra por Madero Norte y rodea la plaza antes de seguir al teatro. Desde el borde del jardín puedes encuadrar la catedral con actividad de calle en primer plano.",
+      "en": "Enter from Madero Norte and circle the square before continuing to the theater. Frame the cathedral from the garden edge with street life in the foreground.",
+      "zh": "从马德罗北街进广场，绕一圈再去剧院。从花园边缘拍摄，可用街头活动作前景、座堂作背景。"
+    }
+  },
+  "teatro-ignacio-de-la-llave": {
+    "about": {
+      "es": "El teatro introduce la arquitectura escénica en el entorno de Parque Castillo. Su entrada y fachada se entienden mejor al verlas en relación con la plaza.",
+      "en": "The theater brings performance architecture to the edge of Parque Castillo. Its entrance and façade make more sense when viewed together with the square.",
+      "zh": "剧院为卡斯蒂略广场增加了演出建筑的层次。把入口、立面和广场放在一起看，比只看正门更能理解它的位置。"
+    },
+    "walk": {
+      "es": "Cruza desde Parque Castillo y consulta la cartelera en el acceso. Desde el espacio peatonal de enfrente, encuadra la fachada completa y deja libre la entrada.",
+      "en": "Cross from Parque Castillo and check the program at the entrance. Photograph the full façade from the pedestrian space opposite while keeping the doors clear.",
+      "zh": "从卡斯蒂略广场走到剧院入口查节目。可在对面步行区拍完整立面，给进场的人留出门口。"
+    }
+  },
+  "mercado-melchor-ocampo": {
+    "about": {
+      "es": "El mercado del centro acerca la compra cotidiana al circuito monumental. Compara los pasillos de abasto con los puestos de comida para ver sus dos usos principales.",
+      "en": "This downtown market brings everyday shopping into the historic-center circuit. Compare the produce aisles with the prepared-food stalls to see its two main uses.",
+      "zh": "老城中心市场把日常采购和历史建筑步行线连在一起。对照生鲜摊道和熟食摊区，可看出市场的两种主要用途。"
+    },
+    "walk": {
+      "es": "Haz la primera vuelta por los pasillos antes de detenerte a comer. Desde la entrada, fotografía la profundidad del mercado sin estorbar la descarga o el paso de clientes.",
+      "en": "Walk the aisles once before stopping to eat. Photograph the depth of the market from the entrance without blocking deliveries or customers.",
+      "zh": "先走一轮摊道，再挑熟食摊停下来。从入口拍市场纵深时，避让卸货与购物人流。"
+    }
+  },
+  "mercado-de-artesanias": {
+    "about": {
+      "es": "El mercado reúne piezas de distintos talleres y técnicas. Pregunta por el lugar de elaboración y el material para comparar los artículos con más contexto.",
+      "en": "The market brings together work from different workshops and techniques. Ask where each piece was made and what it uses to compare items in context.",
+      "zh": "手工艺市场汇集不同作坊和技艺。对比作品时，问问产地与材料，比只看款式更容易发现区别。"
+    },
+    "walk": {
+      "es": "Recorre la primera fila de puestos antes de hacer compras y vuelve a los talleres que te interesen. Pide permiso para fotografiar tejidos y piezas de cerca.",
+      "en": "Walk the first row of stalls before buying, then return to the workshops that interested you. Ask before taking close-ups of textiles and objects.",
+      "zh": "采购前先走完第一排摊位，再回到感兴趣的作坊。近拍织物或器物前先询问摊主。"
+    }
+  },
+  "iglesia-del-carmen": {
+    "about": {
+      "es": "La iglesia se reconoce por su portada hacia la calle y su función religiosa en el centro histórico. Observa cómo la entrada marca el paso de la vía pública al recinto de culto.",
+      "en": "The church is recognizable by its street-facing portal and its place in the religious life of downtown. The entrance marks the transition from street to worship space.",
+      "zh": "卡门教堂的沿街门廊标出老城日常街道与礼拜空间的交界。走近时可看门洞如何引导人从街面进入教堂。"
+    },
+    "walk": {
+      "es": "Llega a pie por el centro y detente primero en el exterior. Toma una foto frontal desde la acera opuesta cuando sea posible hacerlo sin cruzar fuera del paso.",
+      "en": "Walk through downtown and pause outside first. Take a frontal photograph from the opposite pavement when you can reach it via a crossing.",
+      "zh": "步行穿过老城，先停在教堂外看门廊。想拍正面可通过人行横道到对侧人行道取景。"
+    }
+  },
+  "iglesia-del-calvario": {
+    "about": {
+      "es": "La rectoría del Calvario forma parte del paisaje de templos de Orizaba. La portada y el acceso desde la calle son los primeros elementos que conviene comparar con otras iglesias del centro.",
+      "en": "The Calvario rectory is part of Orizaba's network of neighborhood churches. The portal and its approach from the street are the first features to compare with other downtown churches.",
+      "zh": "加尔瓦里奥教堂是奥里萨巴街区教堂步行线的一站，门廊以及它与街道的连接方式适合与老城其他教堂对照观看。"
+    },
+    "walk": {
+      "es": "Busca la rectoría por su nombre completo, recorre el frente y deja el interior para un momento sin oficio. Para fotografiar la portada, usa un ángulo lateral desde la acera.",
+      "en": "Look up the rectory by its full name, walk past the frontage and visit inside between services. Photograph the portal from an angle along the pavement.",
+      "zh": "按教堂全名导航，先看街面立面，礼拜间隙再安排入内。可沿人行道侧拍门廊。"
+    }
+  },
+  "san-juan-de-dios": {
+    "about": {
+      "es": "El templo de San Juan de Dios conserva en su nombre la memoria de la tradición asistencial vinculada a esta orden. En la calle, la entrada de la iglesia permite reconocer el conjunto dentro del tejido del centro.",
+      "en": "San Juan de Dios recalls the religious order's tradition of caring for the sick. From the street, the church entrance helps identify the site within downtown's dense blocks.",
+      "zh": "圣胡安·德迪奥斯教堂的名称保留了与修会照护传统有关的记忆。从街上辨认正门，便能把教堂放进老城街巷格局中理解。"
+    },
+    "walk": {
+      "es": "Acércate desde el centro y mira primero el frente. Para una foto exterior, retrocede hasta un tramo despejado de acera y deja libre el acceso durante el culto.",
+      "en": "Approach from downtown and look at the frontage first. For an exterior photograph, step back to a clear section of pavement and keep the doors free during worship.",
+      "zh": "从老城步行到教堂，先看正面。拍外观可退到空旷的人行道，礼拜时别占用门口。"
+    }
+  },
+  "templo-de-los-dolores": {
+    "about": {
+      "es": "Nuestra Señora de los Dolores añade una parada devocional al paseo por el centro. La fachada se aprecia al comparar la escala de la portada con la altura de los edificios vecinos.",
+      "en": "Our Lady of Sorrows adds a devotional stop to a downtown walk. Look at the portal in relation to the height of the surrounding buildings.",
+      "zh": "痛苦圣母教堂适合串入老城宗教建筑步行路线。把门廊与邻近建筑一起看，更容易感受到它在街区中的尺度。"
+    },
+    "walk": {
+      "es": "Comprueba que el mapa muestre el templo en Orizaba y detente al llegar al frente. Haz una toma corta de la portada desde el lateral sin interferir con la entrada.",
+      "en": "Check that the map points to the church in Orizaba and pause outside on arrival. Take a close view of the portal from the side without interfering with entry.",
+      "zh": "出发前确认地图选中奥里萨巴的同名教堂。抵达后先看外立面，可在门廊侧面拍细部。"
+    }
+  },
+  "museo-hoteleria-mexicana": {
+    "about": {
+      "es": "El museo presenta la evolución del hospedaje en México mediante objetos de recepción, mobiliario y documentos. Las escenas recreadas permiten comparar la experiencia del viajero en distintas épocas.",
+      "en": "The museum traces hospitality in Mexico through reception objects, furniture and documents. Recreated settings show how the traveler's experience has changed.",
+      "zh": "旅馆业博物馆用前台用品、家具和档案介绍墨西哥住宿业发展，复原场景适合对比不同年代的住客体验。"
+    },
+    "walk": {
+      "es": "Llega a Oriente 6 número 660 y empieza por la recepción recreada. Si la sala permite fotos, prueba un plano que incluya el mostrador y los objetos de trabajo.",
+      "en": "Go to 660 Oriente 6 and begin with the recreated reception. If photography is allowed, frame the desk together with the tools of the trade.",
+      "zh": "到东方六街 660 号，从复原前台开始看。展厅允许时，可将柜台与工作用品拍在同一画面。"
+    }
+  },
+  "casa-de-las-leyendas": {
+    "about": {
+      "es": "La casa utiliza escenas e iluminación para narrar leyendas de Orizaba. Su interés está en cómo la puesta en escena transforma relatos orales en un recorrido.",
+      "en": "The attraction uses staged scenes and lighting to tell Orizaba legends. Its interest is the way oral stories become a walk-through experience.",
+      "zh": "传说馆用布景与灯光讲述奥里萨巴传说，适合观察口头故事如何被改编成可步行体验的场景。"
+    },
+    "walk": {
+      "es": "Llega por Norte 1 y pregunta si el recorrido conviene a los niños sensibles a la oscuridad. Fotografía la entrada antes de pasar al interior y sigue las reglas de cada sala.",
+      "en": "Arrive via Norte 1 and ask whether the tour suits children sensitive to dark spaces. Photograph the entrance before going inside and follow the rules in each room.",
+      "zh": "从北一街抵达，先询问较怕黑的孩子是否适合入场。可在入馆前拍入口，室内按各房间规定拍摄。"
+    }
+  },
+  "plaza-bicentenario": {
+    "about": {
+      "es": "La plaza de Poniente 7 funciona como espacio abierto cerca del corredor fluvial. Desde su explanada se entiende la transición entre las calles del centro y la ribera.",
+      "en": "The Poniente 7 plaza is an open space near the river corridor. Its esplanade helps explain the transition between downtown streets and the riverfront.",
+      "zh": "西七街二百周年广场邻近河滨线。站在开阔场地，可以辨认老城街巷如何过渡到河岸。"
+    },
+    "walk": {
+      "es": "Llega por Poniente 7 y elige el descenso señalizado hacia el paseo si continúa abierto. Fotografía desde la parte alta de la explanada para reunir plaza y entorno.",
+      "en": "Arrive via Poniente 7 and take the signed descent toward the walk if open. Use the upper part of the esplanade to photograph the square in its surroundings.",
+      "zh": "从西七街到广场，如通道开放，再沿标识下到河滨步道。从广场较高的一端取景，可把广场和周边街区一并拍入。"
+    }
+  },
+  "puente-metlac": {
+    "about": {
+      "es": "El puente perteneció al Ferrocarril Mexicano entre Sumidero y Fortín. Sus elementos metálicos, el trazado hacia los túneles y el cruce sobre la barranca explican la dificultad de la antigua ruta.",
+      "en": "The bridge was part of the Mexican Railway between Sumidero and Fortín. Its metalwork, alignment toward the tunnels and crossing over the ravine show the challenges of the former route.",
+      "zh": "旧桥属于苏米德罗至福尔廷间的墨西哥铁路。桥身金属结构、隧道走向与峡谷跨越共同展示当年铁路选线的难度。"
+    },
+    "walk": {
+      "es": "Desde Fortín, identifica el acceso de la antigua vía antes de salir. Si el camino está abierto, fotografía el puente desde un punto firme de la aproximación, lejos del borde y sin entrar en túneles cerrados.",
+      "en": "From Fortín, identify the old railway access before leaving. If the path is open, photograph the bridge from a firm point on the approach, away from the drop and without entering closed tunnels.",
+      "zh": "从福尔廷出发前确认旧铁路入口。步道开放时，从桥头一带平稳的公共步行位置取景，远离峡谷边缘，不进封闭隧道。"
+    }
+  },
+  "ex-fabrica-textil-rio-blanco": {
+    "about": {
+      "es": "El complejo textil de finales del siglo XIX fue escenario del movimiento obrero del 7 de enero de 1907. Desde la calle se aprecia la escala de las naves y su relación con la avenida original de acceso.",
+      "en": "The late nineteenth-century mill was a focal point of the labor protests of January 7, 1907. From the street, the size of the industrial buildings and their relationship to the avenue are easy to see.",
+      "zh": "十九世纪末的纺织厂是 1907 年 1 月 7 日工人运动的重要现场。从街上可观察厂房的连续体量及大门与城市道路的关系。"
+    },
+    "walk": {
+      "es": "Empieza en Avenida Veracruz 34 y recorre únicamente la acera pública. Toma una vista oblicua desde un punto despejado para mostrar la longitud del frente; para visitar el interior, consulta la programación local.",
+      "en": "Start at 34 Avenida Veracruz and stay on the public pavement. Shoot along the frontage from a clear point to show its length, and check local schedules for interior events.",
+      "zh": "从韦拉克鲁斯大道 34 号附近沿公共人行道看外观。从空旷处斜拍能表现厂房临街长度；厂内参观按当地活动公告安排。"
+    }
+  }
+}

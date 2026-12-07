@@ -1,6 +1,8 @@
 import type { Locale } from '@/i18n/routing';
 import { SITE } from '@/lib/site-config';
 import { nearbyPath, nearbyPlaces, placeMap, zones, type NearbyPlace } from '@/lib/nearby';
+import editorialData from '@/lib/nearby-editorial.json';
+import { managementNote } from '@/lib/nearby-management';
 import { visitFacts, zoneTransport } from '@/lib/nearby-visit';
 import Header from './Header';
 import Footer from './Footer';
@@ -8,10 +10,10 @@ import { nearbyLabel, PlaceCards } from './NearbyLinks';
 
 const copy = {
   es: {
-    home: 'Inicio', plan: 'Qué ver y cómo organizar la visita', info: 'Información práctica',
+    home: 'Inicio', about: 'Acerca de', walk: 'Recorrido a pie y fotografías', routeQuestion: '¿Qué recorrido conviene seguir y dónde tomar fotos?', plan: 'Qué ver y cómo organizar la visita', info: 'Información práctica',
     location: 'Ubicación', operator: 'Administración', hours: 'Horario', price: 'Entrada',
     source: 'Fuente para la visita', photo: 'Fuente de la foto', transport: 'Cómo llegar',
-    map: 'Abrir ubicación en Google Maps', reviews: 'Opiniones de visitantes',
+    map: 'Cómo llegar a', reviews: 'Opiniones de visitantes',
     readReviews: 'Consultar puntuación y reseñas en Google Maps', related: 'Más paradas en este recorrido',
     faq: 'Preguntas frecuentes', arrival: '¿Dónde queda la entrada o el punto de visita?',
     next: '¿Con qué otra parada puedo combinar la visita?', tickets: '¿Dónde consulto el horario y el acceso?',
@@ -19,10 +21,10 @@ const copy = {
     confirm: 'Consulta los horarios y las condiciones de acceso antes de salir.',
   },
   en: {
-    home: 'Home', plan: 'What to see and how to visit', info: 'Visitor information',
+    home: 'Home', about: 'About', walk: 'Walking route and photo stops', routeQuestion: 'Which route should I follow and where can I take photos?', plan: 'What to see and how to visit', info: 'Visitor information',
     location: 'Location', operator: 'Operator', hours: 'Hours', price: 'Admission',
     source: 'Visitor information source', photo: 'Photo source', transport: 'Getting there',
-    map: 'Open location in Google Maps', reviews: 'Visitor reviews',
+    map: 'Directions to', reviews: 'Visitor reviews',
     readReviews: 'See the rating and reviews on Google Maps', related: 'More stops on this route',
     faq: 'Frequently asked questions', arrival: 'Where is the entrance or visitor area?',
     next: 'What nearby stop can I pair with this visit?', tickets: 'Where can I check hours and admission?',
@@ -30,10 +32,10 @@ const copy = {
     confirm: 'Check opening and admission details before setting out.',
   },
   zh: {
-    home: '首页', plan: '看点与游览建议', info: '基本信息',
+    home: '首页', about: '关于', walk: '步行路线与拍摄机位', routeQuestion: '怎么走，在哪里拍照？', plan: '看点与游览建议', info: '基本信息',
     location: '位置', operator: '管理主体', hours: '开放时间', price: '门票',
     source: '游览资料来源', photo: '照片来源', transport: '交通方式',
-    map: '在 Google 地图上查看位置', reviews: '游客评价',
+    map: '导航至', reviews: '游客评价',
     readReviews: '查看 Google 地图评分和评论', related: '同线路其他景点',
     faq: '常见问题', arrival: '入口或游览点在哪里？',
     next: '可以和哪个周边景点一起逛？', tickets: '在哪里查开放时间和入场方式？',
@@ -59,6 +61,10 @@ export default function NearbyDetail({ locale, place }: { locale: Locale; place:
   const transport = zoneTransport[zone][locale];
   const map = placeMap(place);
   const visit = visitFacts[place.slug];
+  const editorial = editorialData[place.slug as keyof typeof editorialData];
+  const manager = visit?.operator?.[locale];
+  const management = managementNote(place.slug, locale);
+  const mapLabel = `${t.map} ${title} · Google Maps`;
   const facts = [
     [t.location, place.address],
     [t.operator, visit?.operator?.[locale]],
@@ -69,6 +75,7 @@ export default function NearbyDetail({ locale, place }: { locale: Locale; place:
   const faq = [
     [t.arrival, place.address],
     [t.planQuestion, place.description[locale]],
+    [t.routeQuestion, editorial.walk[locale]],
     [t.tickets, [visit?.hours?.[locale], visit?.price?.[locale]].filter(Boolean).join(' ') || t.confirm],
     [t.transit, transport],
     [t.next, neighbors.map((item) => item.name[locale]).join(locale === 'zh' ? '、' : ' · ')],
@@ -112,7 +119,7 @@ export default function NearbyDetail({ locale, place }: { locale: Locale; place:
             <nav className="mb-4 text-sm"><a href={nearbyPath(locale)} className="underline">{nearbyLabel[locale]}</a> / {zones[zone][locale]}</nav>
             <h1 className="font-display mb-4 text-3xl font-bold sm:text-5xl">{title}</h1>
             {locale !== 'es' && title !== place.name.es && <p lang="es" className="mb-4">{place.name.es}</p>}
-            <a href={map} className="underline">{t.map}</a>
+            <a href={map} className="underline">{mapLabel}</a>
             <figure className="mt-6">
               <img src={place.photo.path} alt={title} className="aspect-video w-full rounded-xl object-cover" fetchPriority="high" />
               <figcaption className="mt-2 text-sm"><a href={place.photo.source} className="underline">{t.photo}</a></figcaption>
@@ -120,6 +127,12 @@ export default function NearbyDetail({ locale, place }: { locale: Locale; place:
           </div>
         </section>
         <div className="section-padding mx-auto max-w-4xl px-4 sm:px-6" style={{ color: 'var(--text-secondary)' }}>
+          <Section title={`${t.about} ${title}`}>
+            {manager && <p className="mb-2"><strong>{t.operator}</strong> · {manager}</p>}
+            {management && <p className="mb-3">{management}</p>}
+            <p className="mb-3">{editorial.about[locale]}</p>
+            <a className="underline" href={place.source}>{t.source}</a>
+          </Section>
           <Section title={t.info}>
             <dl className="mb-4 grid gap-3 sm:grid-cols-2">
               {facts.map(([label, value]) => (
@@ -131,9 +144,10 @@ export default function NearbyDetail({ locale, place }: { locale: Locale; place:
             <a className="underline" href={place.source}>{t.source}</a>
           </Section>
           <Section title={t.plan}><p>{place.description[locale]}</p></Section>
+          <Section title={t.walk}><p>{editorial.walk[locale]}</p></Section>
           <Section title={t.transport}>
             <p className="mb-3">{transport}</p>
-            <a className="underline" href={map}>{t.map}</a>
+            <a className="underline" href={map}>{mapLabel}</a>
           </Section>
           <Section title={t.reviews}><a className="underline" href={map}>{t.readReviews}</a></Section>
           <Section title={t.faq}>

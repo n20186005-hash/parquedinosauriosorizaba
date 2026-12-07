@@ -1,3 +1,4 @@
+import type { Locale } from '@/i18n/routing';
 import { setRequestLocale } from 'next-intl/server';
 import { SITE } from '@/lib/site-config';
 import Header from '@/components/Header';
@@ -9,6 +10,7 @@ import ScienceSection from '@/components/ScienceSection';
 import RouteSection from '@/components/RouteSection';
 import HoursSection from '@/components/HoursSection';
 import TicketsSection from '@/components/TicketsSection';
+import { NearbyHomeSection } from '@/components/NearbyLinks';
 import TopicLinks from '@/components/TopicLinks';
 import TransportSection from '@/components/TransportSection';
 import WeatherSection from '@/components/WeatherSection';
@@ -91,6 +93,7 @@ export default async function HomePage({
         <HoursSection />
         <TicketsSection />
         <TopicLinks />
+        <NearbyHomeSection locale={locale as Locale} />
         <TransportSection />
         <WeatherSection />
         <SeasonsSection />
