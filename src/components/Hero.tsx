@@ -6,7 +6,7 @@ export default function Hero() {
   const mapsUrl = SITE.mapsShareUrl;
 
   return (
-    <section className="relative min-h-screen flex items-end pb-16 sm:pb-24 overflow-hidden">
+    <section className="relative min-h-screen flex items-end pt-24 pb-16 sm:pt-0 sm:pb-24 overflow-hidden">
       {/* Background image */}
       <div className="absolute inset-0">
         <img

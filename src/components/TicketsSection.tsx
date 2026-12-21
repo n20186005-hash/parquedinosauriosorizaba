@@ -1,6 +1,7 @@
 'use client';
 
 import { useTranslations } from 'next-intl';
+import { SITE } from '@/lib/site-config';
 
 export default function TicketsSection() {
   const t = useTranslations('tickets');
@@ -105,7 +106,12 @@ export default function TicketsSection() {
             <line x1="12" y1="16" x2="12" y2="12"/>
             <line x1="12" y1="8" x2="12.01" y2="8"/>
           </svg>
-          <p className="text-sm" style={{ color: 'var(--text-secondary)' }}>{t('verifyNote')}</p>
+          <div>
+            <p className="text-sm" style={{ color: 'var(--text-secondary)' }}>{t('verifyNote')}</p>
+            <a href={SITE.tourismParkPageUrl} className="text-sm underline" style={{ color: 'var(--text-primary)' }}>
+              {t('officialLink')}
+            </a>
+          </div>
         </div>
       </div>
     </section>

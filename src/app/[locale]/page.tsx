@@ -1,5 +1,5 @@
 import type { Locale } from '@/i18n/routing';
-import { setRequestLocale } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { SITE } from '@/lib/site-config';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
@@ -34,6 +34,7 @@ export default async function HomePage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
+  const t = await getTranslations('meta');
 
   const selfUrlForSchema = `${SITE.baseUrl}/${locale}`;
   const touristAttractionSchema = {
@@ -43,10 +44,11 @@ export default async function HomePage({
     name: SITE.fullName,
     alternateName: [
       SITE.shortName,
-      `${SITE.city} ${SITE.fullName}`,
+      `${SITE.shortName} de ${SITE.city}`,
       SITE.shortNameEn,
+      'Dinoparque',
     ],
-    description: `Comprehensive visitor guide to ${SITE.fullName} in ${SITE.city}, ${SITE.stateProvince}, ${SITE.country}.`,
+    description: t('description'),
     url: selfUrlForSchema,
     image: [SITE.heroImageUrl],
     address: {

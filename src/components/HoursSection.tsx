@@ -2,6 +2,7 @@
 
 import { useTranslations } from 'next-intl';
 import type { ReactNode } from 'react';
+import { SITE } from '@/lib/site-config';
 
 export default function HoursSection() {
   const t = useTranslations('hours');
@@ -19,7 +20,7 @@ export default function HoursSection() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
           <TimeCard title={t('parkHours')} time={t('parkHoursTime')} iconKey="outdoor" />
-          <TimeCard title={t('closedDays')} time={t('closed')} timeValue={t('closedTime')} iconKey="lighthouse" />
+          <TimeCard title={t('holidaySeason')} time={t('holidayHours')} iconKey="lighthouse" />
         </div>
 
         <div className="mb-6">
@@ -38,6 +39,9 @@ export default function HoursSection() {
           <div>
             <p className="font-medium mb-1" style={{ color: 'var(--text-primary)' }}>{t('warning')}</p>
             <p className="text-sm" style={{ color: 'var(--text-secondary)' }}>{t('warningTime')}</p>
+            <a href={SITE.tourismParkPageUrl} className="text-sm underline" style={{ color: 'var(--text-primary)' }}>
+              {t('officialLink')}
+            </a>
           </div>
         </div>
 
@@ -56,7 +60,7 @@ export default function HoursSection() {
   );
 }
 
-function TimeCard({ title, time, timeValue, iconKey }: { title: string; time?: string; timeValue?: string; iconKey: string }) {
+function TimeCard({ title, time, iconKey }: { title: string; time: string; iconKey: string }) {
   const icons: Record<string, ReactNode> = {
     outdoor: (
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -91,7 +95,7 @@ function TimeCard({ title, time, timeValue, iconKey }: { title: string; time?: s
         {icons[iconKey]}
         <h3 className="font-medium" style={{ color: 'var(--text-primary)' }}>{title}</h3>
       </div>
-      <p className="text-lg font-semibold" style={{ color: 'var(--text-primary)' }}>{time || timeValue}</p>
+      <p className="text-lg font-semibold" style={{ color: 'var(--text-primary)' }}>{time}</p>
     </div>
   );
 }

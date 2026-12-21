@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "奥里萨巴恐龙公园门票｜价格、开放时间与亲子游攻略",
-    "description": "奥里萨巴恐龙公园门票价格、开放时间与亲子游攻略：含怎么去、必看恐龙模型、天气与邻近景点，出行前先看这篇。"
+    "title": "奥里萨巴恐龙公园｜开放时间、门票与亲子游",
+    "description": "带孩子去奥里萨巴恐龙公园（Expo Parque de los Dinosaurios）。查看市旅游局公布的分季开放时间和门票，以及 Casavegas 入口与亲子游览建议。"
   },
   "header": {
     "brand": "Expo Parque de los Dinosaurios",
@@ -12,7 +12,7 @@
     "backToHome": "返回首页"
   },
   "hero": {
-    "title": "奥里萨巴 Expo 恐龙公园：游览攻略",
+    "title": "奥里萨巴恐龙公园",
     "subtitle": "韦拉克鲁斯州 · 墨西哥",
     "rating": "4.7",
     "reviewCount": "9,936",
@@ -22,15 +22,15 @@
     "hoursCta": "开放时间",
     "pricesCta": "门票价格",
     "quickHoursLabel": "开放时间",
-    "quickHours": "周四–周日 10:00–22:00",
+    "quickHours": "10:00–22:00 · 营业日依季节而定",
     "quickPriceLabel": "门票",
-    "quickPrice": "约 $150 墨西哥比索起 · 本地居民免费",
+    "quickPrice": "外地游客 150 墨西哥比索",
     "quickLocationLabel": "位置",
     "quickLocation": "Priv. de Circunvalación，奥里萨巴"
   },
   "intro": {
     "title": "关于 Expo Parque de los Dinosaurios",
-    "lead": "欢迎来到 **Expo Parque de los Dinosaurios**——即广为人知的 **奥里萨巴恐龙公园（Parque de los Dinosaurios de Orizaba）**。它位于墨西哥韦拉克鲁斯州 **奥里萨巴（Orizaba）** 的城市腹地，是旅行者探索这座“魔法小镇”（Pueblo Mágico）时的核心目的地之一，也是墨西哥家庭出游的热门去处。",
+    "lead": "**奥里萨巴恐龙公园**（**Expo Parque de los Dinosaurios**）位于墨西哥韦拉克鲁斯州奥里萨巴的 Casavegas 园区内。市旅游局在官网上使用 Dinoparque 这个名称。",
     "locationChain": [
       { "label": "Expo Parque de los Dinosaurios" },
       { "label": "奥里萨巴", "url": "https://www.orizaba.travel/" },
@@ -38,23 +38,22 @@
       { "label": "墨西哥", "url": "https://visitmexico.com/" }
     ],
     "landmarkCluster": "游览 **Expo Parque de los Dinosaurios** 时，您可以轻松探索周边的历史地标与景点，其中包括相邻的 **微笑公园（Parque de las Sonrisas）** 与市内的地标项目 **奥里萨巴缆车（Teleférico de Orizaba）**。",
-    "description": "Expo Parque de los Dinosaurios 位于墨西哥韦拉克鲁斯州奥里萨巴。这是一个令人惊叹的主题公园，拥有逼真的恐龙模型、互动展览和适合全家游玩的娱乐设施。在这里，您可以穿越回侏罗纪时代，近距离感受恐龙的魅力。如果正在寻找奥里萨巴乃至韦拉克鲁斯适合带孩子玩的地方，这座恐龙公园是当地公认的亲子去处之一；出发前别忘了在本指南的对应章节查看门票价格、开放时间与交通路线。",
+    "description": "带孩子来可以先找霸王龙和伶盗龙，比较模型的脚和牙齿，再选一只最喜欢的恐龙合影。如果孩子还想继续玩，外地游客的门票也包含笑颜公园（Parque de las Sonrisas）。",
     "visitGuide": {
-      "title": "游览建议",
+      "title": "带孩子怎么逛",
       "items": [
-        "周四至周日开放，建议提前规划行程",
-        "参观逼真的恐龙模型和互动展览",
-        "适合全家游玩，建议预留3-4小时",
-        "携带防晒用品和水，户外活动较多"
+        "从 Casavegas 入园，出发前核对当天适用的开放时间。",
+        "带幼儿可先挑几只恐龙看，按孩子的体力安排休息。",
+        "户外参观时带上水和防晒用品。",
+        "购票前确认儿童票规则和票内包含的项目。"
       ]
     },
     "alsoKnownAs": {
-      "title": "核心亮点",
+      "title": "带孩子看什么",
       "items": [
-        "逼真恐龙模型：公园内陈列着各种尺寸的恐龙模型，栩栩如生。",
-        "互动体验：可以参与考古挖掘、恐龙蛋孵化等互动项目。",
-        "教育价值：适合儿童学习恐龙知识，寓教于乐。",
-        "优越位置：位于奥里萨巴，交通便利，周边有众多景点。"
+        "先找市旅游局介绍的霸王龙和伶盗龙。",
+        "让孩子比较模型的大小和牙齿形状。",
+        "孩子还有体力的话，可以接着去笑颜公园玩。"
       ]
     }
   },
@@ -111,38 +110,39 @@
     "plusCodeValue": "VW46+WV 奥里萨巴, 墨西哥韦拉克鲁斯"
   },
   "hours": {
-    "title": "开放时间",
-    "warning": "重要提示",
-    "warningTime": "建议在参观前核实最新开放信息",
-    "tip": "周四至周日开放，请合理安排行程",
-    "parkHours": "公园开放时间",
-    "parkHoursTime": "周四至周日: 10:00–22:00",
-    "closedDays": "周一至周三",
-    "closed": "休息日",
-    "closedTime": "每周一、二、三闭园",
-    "bestTime": "最佳游览时间",
-    "bestTimeDesc": "建议下午前往，天气较为凉爽"
+    "title": "奥里萨巴恐龙公园开放时间",
+    "warning": "出发前确认",
+    "warningTime": "确认到访当天是否实行假期或特别开放时间，尤其是计划周一至周三到访时。",
+    "tip": "恐龙公园从 Casavegas 入园。",
+    "parkHours": "常规时段",
+    "parkHoursTime": "周四至周日 10:00–22:00",
+    "bestTime": "带孩子参观",
+    "bestTimeDesc": "留出慢慢看模型和中途休息的时间。",
+    "officialLink": "查看奥里萨巴市旅游局公布的开放时间",
+    "holidaySeason": "假期时段",
+    "holidayHours": "周一至周日 10:00–22:00"
   },
   "tickets": {
     "title": "门票与价格",
-    "intro": "票价可能因季节或活动而调整，请于入园前在现场确认最新价格。",
+    "intro": "以下是奥里萨巴市旅游局公布的 Casavegas 入园票价。请查看到访当天适用的价格。",
     "residentLabel": "本地居民",
     "residentValue": "免费",
-    "residentNote": "凭奥里萨巴有效官方证件",
-    "generalLabel": "一般游客",
-    "generalValue": "约 $150 墨西哥比索起",
-    "generalNote": "约略价格；通常包含 Casavegas、笑颜公园等邻近景点",
+    "residentNote": "凭奥里萨巴本地选民证免费入园",
+    "generalLabel": "外地游客",
+    "generalValue": "150 墨西哥比索",
+    "generalNote": "市旅游局公布的 Casavegas 入园票价",
     "childrenLabel": "儿童",
-    "childrenValue": "现场确认",
+    "childrenValue": "按身高确认票价",
     "studentsLabel": "学生",
-    "studentsValue": "可享优惠",
+    "studentsValue": "向售票处确认",
     "groupsLabel": "团体与学校",
-    "groupsValue": "专属价格",
+    "groupsValue": "向售票处确认",
     "includesTitle": "门票包含什么？",
-    "includesText": "门票通常包含真实尺寸的恐龙模型步道与互动体验区；依季节可能包含 Casavegas、笑颜公园等邻近景点。购票时请确认所含项目。",
-    "verifyNote": "价格与入园政策可能变动，请于现场确认最新价格后再购票。",
+    "includesText": "市旅游局列出的外地游客门票包含 Casavegas、刑具博物馆、恐龙公园和笑颜公园。带孩子可以先看恐龙，再去笑颜公园玩。",
+    "verifyNote": "付款前确认儿童入园规则，以及想参加的额外活动是否另有条件。",
     "tipsLabel": "建议",
-    "tipsValue": "线上或现场购票可能享有优惠；周末建议提早到达。"
+    "tipsValue": "线上或现场购票可能享有优惠；周末建议提早到达。",
+    "officialLink": "查看奥里萨巴市旅游局公布的门票信息"
   },
   "transport": {
     "title": "交通方式",
@@ -283,20 +283,20 @@
         "a": "Expo Parque de los Dinosaurios 位于墨西哥韦拉克鲁斯州奥里萨巴（Orizaba），地址为 Priv. de Circunvalación, Colonia Agrícola Moctezuma, 94345。"
       },
       {
-        "q": "恐龙公园的开放时间是什么？",
-        "a": "常规情况下公园于周四至周日 10:00–22:00 开放，周一至周三闭园；节假日营业安排可能调整，建议出行前通过官方渠道核实最新时间。"
+        "q": "奥里萨巴恐龙公园每天都开吗？",
+        "a": "市旅游局公布的常规时段为周四至周日，假期时段为周一至周日，两个时段的开放时间都是 10:00–22:00。周一至周三前往前，请先确认当天是否实行假期时段。"
       },
       {
         "q": "奥里萨巴恐龙公园门票多少钱？",
-        "a": "入园政策可能随季节或活动调整。据奥里萨巴官方旅游指南介绍，持有有效证件的当地居民可免费入园，其他游客通常需购票（约 150 墨西哥比索，票价往往包含卡萨维加斯（Casavegas）与微笑公园等邻近景点）。建议在入园前确认最新票价。"
+        "a": "市旅游局的公园专页公布外地游客票价为 150 墨西哥比索，奥里萨巴居民凭本地选民证免费入园。入口设在 Casavegas。"
       },
       {
-        "q": "在恐龙公园里可以看到什么？",
-        "a": "公园展出多位艺术家创作的侏罗纪恐龙大型仿真模型，包括霸王龙、梁龙、棘龙与三角龙等，每座模型旁都配有科普介绍，寓教于乐。"
+        "q": "带孩子可以找哪些恐龙？",
+        "a": "奥里萨巴市旅游局特别介绍了霸王龙和伶盗龙。可以先找这两种模型，让孩子挑出脚、牙齿或大小上的一处不同。"
       },
       {
-        "q": "Expo Parque de los Dinosaurios 适合带孩子游玩吗？",
-        "a": "非常适合。公园以家庭亲子游客为主要对象，将娱乐与教育相结合，深受儿童和学校团体的欢迎。"
+        "q": "带幼儿怎么安排游览？",
+        "a": "先挑几只恐龙慢慢看，留出中途休息的时间。如果孩子还想玩，可以接着去笑颜公园。记得带水和防晒用品。"
       },
       {
         "q": "如何前往奥里萨巴的恐龙公园？",
@@ -305,6 +305,14 @@
       {
         "q": "恐龙公园附近还有哪些值得一去的景点？",
         "a": "公园旁边就是微笑公园（Parque de las Sonrisas），附近还有埃斯卡梅拉山生态公园；市内热门的奥里萨巴缆车（上博雷戈山俯瞰全城）与铁宫（Palacio de Hierro）等也很方便与本次行程组合游览。"
+      },
+      {
+        "q": "150 墨西哥比索的门票包含什么？",
+        "a": "市旅游局的恐龙公园专页列出 Casavegas、刑具博物馆、恐龙公园和笑颜公园。如果想参加某项额外活动，可在售票处确认具体条件。"
+      },
+      {
+        "q": "怎么知道孩子需不需要买票？",
+        "a": "市旅游局的 Casavegas 指南写明，身高不超过 1.20 米的儿童免费。付款前可在 Casavegas 入口确认到访当天适用的规则。"
       }
     ]
   },
@@ -316,6 +324,11 @@
         "name": "奥里萨巴官方旅游指南（Pueblo Mágico）— 恐龙公园",
         "desc": "公园的官方介绍、开放时间与门票信息",
         "url": "https://www.orizaba.travel/parque-dinosaurios/"
+      },
+      {
+        "name": "奥里萨巴市旅游局 — Casavegas 入园信息",
+        "desc": "Casavegas 公布的儿童入园条件",
+        "url": "https://www.orizaba.travel/nidodedragones/"
       },
       {
         "name": "奥里萨巴市政府 Ayuntamiento de Orizaba",
@@ -619,8 +632,8 @@
       "items": [
         {
           "name": "亲子家庭线",
-          "desc": "以儿童的步速与兴趣为中心：先看体型大、辨识度高的霸王龙和三角龙，再玩模拟考古，把科普讲解穿插在游玩间隙。",
-          "note": "小贴士：备足饮用水、湿巾与防晒；下午常有阵雨，书包里放一件轻便雨衣。"
+          "desc": "先找霸王龙和伶盗龙，让孩子选一只模型仔细观察。逛完再根据孩子的体力决定是否去笑颜公园。",
+          "note": "带上饮用水和防晒用品。如果打算逛两个公园，进 Casavegas 时先确认手里的票包含哪些区域。"
         },
         {
           "name": "摄影自然线",

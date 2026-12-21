@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Parque de los Dinosaurios Orizaba | Precios y Horarios",
-    "description": "Consulta precios, horarios, ubicación, fotos y consejos para visitar el Expo Parque de los Dinosaurios en Orizaba, Veracruz. Planea tu visita."
+    "title": "Parque de los Dinosaurios de Orizaba | Horarios y boletos",
+    "description": "Visita en familia el Expo Parque de los Dinosaurios en Orizaba. Consulta los horarios de temporada, el precio publicado y cómo entrar por Casavegas."
   },
   "header": {
     "brand": "Expo Parque de los Dinosaurios",
@@ -12,7 +12,7 @@
     "backToHome": "Volver al Inicio"
   },
   "hero": {
-    "title": "Expo Parque de los Dinosaurios en Orizaba: Guía para tu Visita",
+    "title": "Expo Parque de los Dinosaurios de Orizaba",
     "subtitle": "Veracruz · México",
     "rating": "4.7",
     "reviewCount": "9,936",
@@ -22,15 +22,15 @@
     "hoursCta": "Horarios",
     "pricesCta": "Boletos y Precios",
     "quickHoursLabel": "Horario",
-    "quickHours": "Jue–Dom 10:00–22:00",
+    "quickHours": "10:00–22:00 · Días según temporada",
     "quickPriceLabel": "Entrada",
-    "quickPrice": "Desde $150 MXN · Residentes gratis",
+    "quickPrice": "$150 MXN para foráneos",
     "quickLocationLabel": "Ubicación",
     "quickLocation": "Priv. de Circunvalación, Orizaba"
   },
   "intro": {
     "title": "Acerca de Expo Parque de los Dinosaurios",
-    "lead": "Bienvenido a **Expo Parque de los Dinosaurios**, ampliamente reconocido como **el Parque de los Dinosaurios de Orizaba**. Ubicado en el corazón de **Orizaba**, **Veracruz**, **México**, este destino es un punto de referencia para los viajeros que visitan la región y una parada favorita para los paseos familiares.",
+    "lead": "El **Expo Parque de los Dinosaurios de Orizaba**, que la guía turística municipal llama **Dinoparque**, está en el complejo Casavegas, en Orizaba, Veracruz.",
     "locationChain": [
       { "label": "Expo Parque de los Dinosaurios" },
       { "label": "Orizaba", "url": "https://www.orizaba.travel/" },
@@ -38,23 +38,22 @@
       { "label": "México", "url": "https://visitmexico.com/" }
     ],
     "landmarkCluster": "Al visitar **Expo Parque de los Dinosaurios**, los viajeros pueden explorar fácilmente los monumentos y atractivos de los alrededores, incluidos el cercano **Parque de las Sonrisas** y el emblemático **Teleférico de Orizaba**.",
-    "description": "Expo Parque de los Dinosaurios se encuentra en Orizaba, Veracruz, México. Es un parque temático increíble que cuenta con modelos realistas de dinosaurios, exhibiciones interactivas y instalaciones de entretenimiento para toda la familia. Aquí, puedes viajar de regreso a la era Jurásica y experimentar el encanto de los dinosaurios de cerca. Si buscas qué hacer con niños en Orizaba o en Veracruz, este parque de dinosaurios es una de las opciones familiares más reconocidas de la región. Antes de tu visita revisa los precios de los boletos, el horario y cómo llegar en las secciones de esta guía.",
+    "description": "Si vas con niños, empieza por los modelos del T. rex y los velocirraptores. Pídeles que comparen las patas y los dientes y que elijan un favorito para la foto. Si quieren seguir jugando, el Parque de las Sonrisas forma parte del mismo acceso para visitantes foráneos.",
     "visitGuide": {
-      "title": "Consejos de Visita",
+      "title": "Visita con niños",
       "items": [
-        "Abierto de jueves a domingo, planifica tu viaje con anticipación",
-        "Visita los modelos realistas de dinosaurios y las exhibiciones interactivas",
-        "Ideal para visitas familiares, permite 3-4 horas",
-        "Trae protección solar y agua, la mayoría son actividades al aire libre"
+        "Entra por Casavegas y comprueba qué horario aplica a tu fecha.",
+        "Con niños pequeños, elige unos cuantos dinosaurios y haz una pausa cuando la necesiten.",
+        "Lleva agua y protección solar para el recorrido al aire libre.",
+        "Antes de comprar, confirma la tarifa infantil y qué incluye el boleto."
       ]
     },
     "alsoKnownAs": {
-      "title": "Destacados",
+      "title": "Qué ver con niños",
       "items": [
-        "Modelos de Dinosaurios Realistas: Varios modelos de dinosaurios exhibidos en todo el parque, muy realistas e impresionantes.",
-        "Experiencias Interactivas: Participa en excavaciones arqueológicas, eclosión de huevos de dinosaurio y otras actividades interactivas.",
-        "Valor Educativo: Perfecto para que los niños aprendan sobre dinosaurios, combinando educación con entretenimiento.",
-        "Ubicación Privilegiada: Ubicado en Orizaba con transporte conveniente y muchas atracciones cercanas."
+        "Busca el T. rex y los velocirraptores que destaca la guía turística de Orizaba.",
+        "Anima a los niños a comparar el tamaño de los modelos y la forma de sus dientes.",
+        "Si el grupo tiene ganas de seguir, combina el recorrido con el Parque de las Sonrisas."
       ]
     }
   },
@@ -111,38 +110,39 @@
     "plusCodeValue": "VW46+WV Orizaba, Veracruz, México"
   },
   "hours": {
-    "title": "Horarios de Apertura",
-    "warning": "Notas Importantes",
-    "warningTime": "Se recomienda verificar la información más reciente de apertura antes de visitar",
-    "tip": "Abierto de jueves a domingo, por favor planifica tu viaje en consecuencia",
-    "parkHours": "Horario del Parque",
-    "parkHoursTime": "Jueves a domingo: 10:00–22:00",
-    "closedDays": "Lunes a miércoles",
-    "closed": "Cerrado",
-    "closedTime": "Cerrado todos los lunes, martes, miércoles",
-    "bestTime": "Mejor Época para Visitar",
-    "bestTimeDesc": "Visitas por la tarde recomendadas, clima más fresco"
+    "title": "Horarios del Parque de los Dinosaurios",
+    "warning": "Antes de salir",
+    "warningTime": "Confirma si tu fecha tiene horario vacacional o especial, sobre todo si planeas ir de lunes a miércoles.",
+    "tip": "El acceso al Dinoparque es por Casavegas.",
+    "parkHours": "Temporada regular",
+    "parkHoursTime": "Jueves a domingo, 10:00–22:00",
+    "bestTime": "Si vas con niños",
+    "bestTimeDesc": "Reserva tiempo para recorrer los modelos con calma y hacer una pausa.",
+    "officialLink": "Consulta el horario en Turismo de Orizaba",
+    "holidaySeason": "Temporada vacacional",
+    "holidayHours": "Lunes a domingo, 10:00–22:00"
   },
   "tickets": {
     "title": "Precios y Entradas",
-    "intro": "Las tarifas pueden variar según la temporada o los eventos; confirma el precio vigente en la entrada antes de tu visita.",
+    "intro": "Turismo de Orizaba publica estas tarifas para el acceso por Casavegas. Confirma su vigencia para tu fecha.",
     "residentLabel": "Residentes locales",
     "residentValue": "Gratis",
-    "residentNote": "Con identificación oficial vigente de Orizaba",
-    "generalLabel": "Visitantes generales",
-    "generalValue": "Desde $150 MXN",
-    "generalNote": "Aprox.; suele incluir atracciones vecinas como Casavegas y el Parque de las Sonrisas",
+    "residentNote": "Con credencial de elector de Orizaba",
+    "generalLabel": "Visitantes de fuera de Orizaba",
+    "generalValue": "$150 MXN",
+    "generalNote": "Tarifa publicada para el acceso por Casavegas",
     "childrenLabel": "Niños",
-    "childrenValue": "Verifica en sitio",
+    "childrenValue": "Confirma la tarifa según la estatura",
     "studentsLabel": "Estudiantes",
-    "studentsValue": "Descuentos disponibles",
+    "studentsValue": "Consulta en taquilla",
     "groupsLabel": "Grupos y escuelas",
-    "groupsValue": "Tarifa especial",
+    "groupsValue": "Consulta en taquilla",
     "includesTitle": "¿Qué incluye la entrada?",
-    "includesText": "El acceso generalmente incluye el recorrido por los modelos de dinosaurios a tamaño real y las zonas interactivas; según la temporada puede incluir atracciones cercanas como Casavegas y el Parque de las Sonrisas. Confirma lo incluido al comprar.",
-    "verifyNote": "Los precios y las políticas de acceso pueden cambiar. Verifica la tarifa vigente en el lugar antes de tu visita.",
+    "includesText": "La tarifa publicada para foráneos incluye Casavegas, el Museo de la Tortura, el Parque de los Dinosaurios y el Parque de las Sonrisas. Si algún niño no quiere entrar al museo, puedes seguir con los dinosaurios y el Parque de las Sonrisas.",
+    "verifyNote": "Antes de pagar, verifica la tarifa infantil y el acceso a cualquier actividad adicional.",
     "tipsLabel": "Recomendaciones",
-    "tipsValue": "La compra en línea o en taquilla puede tener promociones; llega temprano los fines de semana."
+    "tipsValue": "La compra en línea o en taquilla puede tener promociones; llega temprano los fines de semana.",
+    "officialLink": "Consulta el precio en Turismo de Orizaba"
   },
   "transport": {
     "title": "Transporte",
@@ -283,20 +283,20 @@
         "a": "Expo Parque de los Dinosaurios está en Orizaba, Veracruz, México, en Priv. de Circunvalación, Colonia Agrícola Moctezuma, 94345."
       },
       {
-        "q": "¿Cuál es el horario del parque de dinosaurios?",
-        "a": "El parque suele abrir de jueves a domingo de 10:00 a 22:00 y permanece cerrado de lunes a miércoles; los horarios en días festivos pueden variar. Confirma el horario vigente antes de tu visita."
+        "q": "¿Abre todos los días el Parque de los Dinosaurios de Orizaba?",
+        "a": "Turismo de Orizaba indica que abre de jueves a domingo en temporada regular y de lunes a domingo en vacaciones, de 10:00 a 22:00 en ambos casos. Si vas de lunes a miércoles, verifica que se aplique el horario vacacional a tu fecha."
       },
       {
         "q": "¿Cuánto cuesta la entrada al Parque de los Dinosaurios en Orizaba?",
-        "a": "Las políticas de acceso pueden cambiar según la temporada o los eventos. De acuerdo con la guía oficial de turismo de Orizaba, los residentes locales entran gratis con identificación oficial vigente, mientras que otros visitantes normalmente pagan una cuota (alrededor de 150 MXN, que suele incluir atracciones vecinas como Casavegas y el Parque de las Sonrisas). Confirma los precios vigentes en el lugar."
+        "a": "La ficha municipal publica $150 MXN para visitantes de fuera de Orizaba. Los residentes entran gratis con credencial de elector de Orizaba. El acceso es por Casavegas."
       },
       {
-        "q": "¿Qué puedo ver en Expo Parque de los Dinosaurios?",
-        "a": "El parque exhibe réplicas de gran tamaño y aspecto realista de dinosaurios del Jurásico, creadas por diferentes artistas, como el Tyrannosaurus rex, el Diplodocus, el Spinosaurus y el Triceratops, con información educativa junto a cada modelo."
+        "q": "¿Qué dinosaurios puedo buscar con mis hijos?",
+        "a": "La ficha de Turismo de Orizaba destaca el T. rex y los velocirraptores. Empieza con esos dos y pídele a cada niño que encuentre una diferencia entre sus patas, dientes o tamaño."
       },
       {
-        "q": "¿Expo Parque de los Dinosaurios es apto para niños y familias?",
-        "a": "Sí. El parque está pensado para paseos familiares y combina diversión con educación, por lo que es muy popular entre los niños y los grupos escolares."
+        "q": "¿Cómo organizar una visita con niños pequeños?",
+        "a": "Haz primero un recorrido corto por los modelos y deja margen para una pausa. Si los niños quieren seguir jugando, puedes continuar al Parque de las Sonrisas. Lleva agua y protección solar."
       },
       {
         "q": "¿Cómo llego al parque de dinosaurios en Orizaba?",
@@ -305,6 +305,14 @@
       {
         "q": "¿Qué atracciones hay cerca de Expo Parque de los Dinosaurios?",
         "a": "Justo al lado del parque está el Parque de las Sonrisas, y el Eco parque Cerro de la Escamela queda muy cerca. Los atractivos del centro, como el Teleférico de Orizaba (al Cerro del Borrego) y el Palacio de Hierro, también se pueden combinar fácilmente con la visita."
+      },
+      {
+        "q": "¿Qué incluye el boleto de $150 MXN?",
+        "a": "La ficha del Dinoparque enumera Casavegas, el Museo de la Tortura, el Parque de los Dinosaurios y el Parque de las Sonrisas. Confirma en taquilla si una actividad concreta tiene condiciones adicionales."
+      },
+      {
+        "q": "¿Cómo confirmo si mi hijo paga entrada?",
+        "a": "La guía municipal de Casavegas indica entrada gratuita para niños de hasta 1,20 m. Confirma en el acceso de Casavegas que la regla se aplica a tu visita antes de comprar los boletos."
       }
     ]
   },
@@ -316,6 +324,11 @@
         "name": "Guía Oficial de Turismo de Orizaba (Pueblo Mágico) - Parque de los Dinosaurios",
         "desc": "Descripción, horarios y admisión oficiales del Parque de los Dinosaurios",
         "url": "https://www.orizaba.travel/parque-dinosaurios/"
+      },
+      {
+        "name": "Turismo de Orizaba — acceso a Casavegas",
+        "desc": "Condiciones de entrada infantil publicadas para Casavegas",
+        "url": "https://www.orizaba.travel/nidodedragones/"
       },
       {
         "name": "Ayuntamiento de Orizaba",
@@ -619,8 +632,8 @@
       "items": [
         {
           "name": "Familias con niños",
-          "desc": "Centra el día en el ritmo y la curiosidad de los niños: empieza por los dinosaurios grandes y fáciles de reconocer como el T. rex y el Triceratops, luego prueba la excavación simulada y entrelaza explicaciones breves entre actividades.",
-          "note": "Consejo: lleva agua, toallitas y protector solar, y ten a mano un impermeable ligero para las lluvias de la tarde."
+          "desc": "Empieza por el T. rex y los velocirraptores. Deja que los niños elijan un modelo para observar de cerca y decidan después si quieren seguir al Parque de las Sonrisas.",
+          "note": "Lleva agua y protección solar. Si quieres visitar ambos parques, confirma los accesos de tu boleto al entrar por Casavegas."
         },
         {
           "name": "Fotografía y naturaleza",
