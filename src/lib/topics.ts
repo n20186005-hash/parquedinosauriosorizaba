@@ -31,17 +31,17 @@ export const topicMeta: Record<
     es: {
       title: 'Precios y Horarios del Parque de los Dinosaurios Orizaba',
       description:
-        'Horarios de apertura y precios del Parque de los Dinosaurios en Orizaba, Veracruz. Residentes locales gratis, visitantes generales desde $150 MXN e incluye atracciones cercanas.',
+        'Horarios de temporada del Parque de los Dinosaurios de Orizaba, entrada por Casavegas y tarifas publicadas por Turismo de Orizaba.',
     },
     en: {
       title: 'Orizaba Dinosaur Park Prices & Opening Hours',
       description:
-        'Opening hours and prices for the Dinosaur Park in Orizaba, Veracruz. Local residents free, general visitors from $150 MXN, often including nearby attractions.',
+        'See Orizaba Dinosaur Park’s regular and holiday hours, the Casavegas entrance and ticket prices published by Orizaba Tourism.',
     },
     zh: {
       title: '奥里萨巴恐龙公园门票与开放时间',
       description:
-        '奥里萨巴恐龙公园的开放时间与门票价格。本地居民免费，一般游客约 150 墨西哥比索起，通常包含邻近景点。',
+        '查看奥里萨巴恐龙公园常规及假期开放时间、Casavegas 入口，以及市旅游局公布的外地票价和本地居民入园条件。',
     },
   },
   'como-llegar': {
@@ -102,22 +102,23 @@ export const topicContent: Record<TopicSlug, Record<Locale, TopicContent>> = {
     es: {
       h1: 'Precios y Horarios del Parque de los Dinosaurios en Orizaba',
       intro:
-        'Antes de salir, revisa los horarios de apertura y la política de precios del Expo Parque de los Dinosaurios. La información puede cambiar según la temporada o los eventos; confirma siempre lo vigente en el lugar.',
+        'El Expo Parque de los Dinosaurios de Orizaba se visita entrando por Casavegas. La ficha municipal del Dinoparque publica horarios distintos para temporada regular y vacacional.',
       sections: [
         {
           id: 'horarios',
           title: 'Horarios de apertura',
           body: [
-            'El parque suele abrir de jueves a domingo de 10:00 a 22:00 y permanece cerrado los lunes, martes y miércoles.',
-            'En fechas festivas o vacaciones escolares el horario puede modificarse; consulta el aviso oficial o llama antes de tu visita para evitar sorpresas.',
+            'En temporada regular, abre de jueves a domingo de 10:00 a 22:00. En temporada vacacional, abre todos los días en ese mismo horario.',
+            'Si planeas ir de lunes a miércoles, consulta con Turismo de Orizaba si el horario vacacional aplica a tu fecha.',
           ],
         },
         {
           id: 'precios',
           title: 'Precios de entrada',
           body: [
-            'Los residentes locales de Orizaba entran gratis presentando una identificación oficial vigente con domicilio en el municipio.',
-            'Los visitantes generales normalmente pagan una cuota de aproximadamente $150 MXN; este acceso suele incluir atracciones vecinas como Casavegas y el Parque de las Sonrisas. Niño, estudiantes y grupos/escuelas pueden tener tarifas especiales o descuentos.',
+            'Turismo de Orizaba publica una tarifa de $150 MXN para quienes visitan desde fuera de Orizaba. Los residentes pueden entrar gratis con credencial de elector de Orizaba.',
+            'La tarifa publicada para foráneos cubre Casavegas, el Museo de la Tortura, el Parque de los Dinosaurios y el Parque de las Sonrisas. Si quieres hacer una actividad adicional, confirma sus condiciones en taquilla.',
+            'La guía municipal de Casavegas indica entrada gratuita para niños de hasta 1,20 m de estatura, sean residentes o visitantes. Confirma la aplicación de esta regla antes de pagar.',
           ],
         },
         {
@@ -132,41 +133,50 @@ export const topicContent: Record<TopicSlug, Record<Locale, TopicContent>> = {
       faq: [
         {
           q: '¿Cuánto cuesta la entrada al Parque de los Dinosaurios en Orizaba?',
-          a: 'Los residentes locales entran gratis con identificación oficial; los visitantes generales normalmente pagan alrededor de $150 MXN, y ese acceso suele incluir atracciones cercanas como Casavegas y el Parque de las Sonrisas. Confirma el precio vigente en el lugar.',
+          a: 'La ficha del Dinoparque publica $150 MXN para visitantes de fuera de Orizaba. Confirma la tarifa vigente para tu fecha.',
         },
         {
           q: '¿El parque abre los lunes?',
-          a: 'No. El parque permanece cerrado los lunes, martes y miércoles; abre jueves a domingo de 10:00 a 22:00. Los horarios festivos pueden variar.',
+          a: 'Los lunes, martes y miércoles abre de 10:00 a 22:00 durante la temporada vacacional. En temporada regular, el horario publicado es de jueves a domingo.',
         },
         {
-          q: '¿La entrada incluye otras atracciones?',
-          a: 'Según la temporada, el acceso suele incluir atracciones vecinas como Casavegas y el Parque de las Sonrisas. Pregunta al comprar qué está incluido.',
+          q: '¿Qué incluye el boleto de $150 MXN?',
+          a: 'La ficha municipal incluye Casavegas, el Museo de la Tortura, el Parque de los Dinosaurios y el Parque de las Sonrisas. Pregunta en taquilla por cualquier actividad adicional.',
         },
         {
-          q: '¿Hay descuento para estudiantes?',
-          a: 'Sí, suele haber descuentos para estudiantes con credencial vigente y tarifas especiales para grupos y escuelas. Confirma en taquilla.',
+          q: '¿Dónde se entra al Parque de los Dinosaurios?',
+          a: 'Entra por Casavegas, en la colonia Agrícola Moctezuma de Orizaba. El acceso al Dinoparque forma parte de ese complejo.',
+        },
+        {
+          q: '¿Qué identificación necesitan los residentes?',
+          a: 'Turismo de Orizaba indica entrada gratuita con credencial de elector de Orizaba. Lleva esa credencial para acreditar la residencia en el acceso.',
+        },
+        {
+          q: '¿Los niños pagan entrada?',
+          a: 'La ficha municipal de Casavegas indica que los niños de hasta 1,20 m entran gratis. Confirma que la regla se aplica a tu visita antes de comprar.',
         },
       ],
     },
     en: {
       h1: 'Prices & Opening Hours of the Dinosaur Park in Orizaba',
       intro:
-        'Before you head out, check the opening hours and pricing policy of Expo Dinosaur Park. Details may change with the season or events; always confirm the current info on site.',
+        'Enter Orizaba Dinosaur Park through Casavegas. The municipal Dinoparque listing gives separate schedules for the regular and holiday seasons.',
       sections: [
         {
           id: 'horarios',
           title: 'Opening hours',
           body: [
-            'The park is generally open Thursday to Sunday from 10:00 to 22:00 and closed on Mondays, Tuesdays and Wednesdays.',
-            'On public holidays or school vacations the schedule may change; check the official notice or call ahead so you are not surprised.',
+            'In the regular season, the park opens Thursday through Sunday from 10:00 to 22:00. During holiday season it opens daily at the same hours.',
+            'If you plan to visit Monday through Wednesday, check with Orizaba Tourism that the holiday schedule applies to your date.',
           ],
         },
         {
           id: 'precios',
           title: 'Admission prices',
           body: [
-            'Local residents of Orizaba enter free with a valid official ID showing a municipal address.',
-            'General visitors usually pay a fee of about $150 MXN; this admission often includes neighbouring attractions such as Casavegas and Parque de las Sonrisas. Children, students and groups/schools may have special rates or discounts.',
+            'Orizaba Tourism lists MXN 150 for visitors from outside Orizaba. Orizaba residents enter free with an Orizaba voter ID.',
+            'The published non-resident ticket covers Casavegas, the Museum of Torture, the Dinosaur Park and Parque de las Sonrisas. Ask at the ticket office about any extra activity you plan to do.',
+            'The municipal Casavegas guide lists free entry for children up to 1.20 m tall, whether they live in Orizaba or are visiting. Confirm the rule before paying.',
           ],
         },
         {
@@ -181,41 +191,50 @@ export const topicContent: Record<TopicSlug, Record<Locale, TopicContent>> = {
       faq: [
         {
           q: 'How much does it cost to enter the Dinosaur Park in Orizaba?',
-          a: 'Local residents enter free with an official ID; general visitors usually pay around $150 MXN, and that admission often includes nearby attractions such as Casavegas and Parque de las Sonrisas. Confirm the current price on site.',
+          a: 'The Dinoparque listing quotes MXN 150 for visitors from outside Orizaba. Confirm the current rate for the date you plan to visit.',
         },
         {
           q: 'Is the park open on Mondays?',
-          a: 'No. The park is closed on Mondays, Tuesdays and Wednesdays; it is open Thursday to Sunday from 10:00 to 22:00. Holiday hours may vary.',
+          a: 'During holiday season the park opens from 10:00 to 22:00 on Mondays, Tuesdays and Wednesdays. The regular-season schedule runs Thursday through Sunday.',
         },
         {
-          q: 'Does admission include other attractions?',
-          a: 'Depending on the season, admission often includes nearby attractions such as Casavegas and Parque de las Sonrisas. Ask at the ticket office what is included.',
+          q: 'What does the MXN 150 ticket cover?',
+          a: 'The municipal park listing includes Casavegas, the Museum of Torture, the Dinosaur Park and Parque de las Sonrisas. Ask at the ticket office about any extra activity.',
         },
         {
-          q: 'Are there student discounts?',
-          a: 'Yes, students usually get discounts with a valid ID, and there are special rates for groups and schools. Confirm at the box office.',
+          q: 'Which entrance should I use for the Dinosaur Park?',
+          a: 'Enter through Casavegas in the Agrícola Moctezuma neighbourhood of Orizaba. The Dinosaur Park is part of that complex.',
+        },
+        {
+          q: 'What ID do Orizaba residents need?',
+          a: 'Orizaba Tourism lists free admission with an Orizaba voter ID. Bring that card to show at the entrance.',
+        },
+        {
+          q: 'Do children need a ticket?',
+          a: 'The municipal Casavegas guide lists free admission for children up to 1.20 m tall. Confirm that the rule applies to your visit before buying tickets.',
         },
       ],
     },
     zh: {
       h1: '奥里萨巴恐龙公园的门票与开放时间',
       intro:
-        '出发前请先查看 Expo 恐龙公园的开放时间与票价政策。相关信息可能随季节或活动调整，请以现场最新公告为准。',
+        '奥里萨巴恐龙公园（Expo Parque de los Dinosaurios）从卡萨维加斯（Casavegas）进入。市旅游局的恐龙公园专页分别公布了常规和假期时段。',
       sections: [
         {
           id: 'horarios',
           title: '开放时间',
           body: [
-            '公园通常周四至周日 10:00–22:00 开放，周一、周二、周三休园。',
-            '在国定假日或学校假期期间，开放时间可能调整；出发前请查看官方公告或致电确认。',
+            '常规时段为周四至周日 10:00–22:00。假期时段为周一至周日 10:00–22:00。',
+            '如果计划周一至周三前往，请先向奥里萨巴市旅游局确认当天是否采用假期时段。',
           ],
         },
         {
           id: 'precios',
           title: '门票价格',
           body: [
-            '奥里萨巴本地居民凭有效的本市官方证件可免费入园。',
-            '一般游客通常需支付约 150 墨西哥比索；该门票通常包含 Casavegas、笑颜公园等邻近景点。儿童、学生以及团体／学校可能有专属价格或优惠。',
+            '市旅游局公布的外地游客票价为 150 墨西哥比索。奥里萨巴居民凭本地选民证免费入园。',
+            '外地游客的门票包含 Casavegas、刑具博物馆、恐龙公园和笑颜公园。如果想参加额外活动，可在售票处确认适用条件。',
+            '市旅游局的 Casavegas 指南写明，身高不超过 1.20 米的儿童可免费入园，适用于本地居民和外地游客。付款前请确认当天适用的规则。',
           ],
         },
         {
@@ -230,19 +249,27 @@ export const topicContent: Record<TopicSlug, Record<Locale, TopicContent>> = {
       faq: [
         {
           q: '奥里萨巴恐龙公园门票多少钱？',
-          a: '本地居民凭官方证件免费入园；一般游客通常约 150 墨西哥比索，且该门票通常包含 Casavegas、笑颜公园等邻近景点。请以现场最新价格为准。',
+          a: '恐龙公园专页公布的外地游客票价为 150 墨西哥比索。请确认到访当天的票价。',
         },
         {
           q: '公园周一开放吗？',
-          a: '不开放。公园周一、周二、周三休园，周四至周日 10:00–22:00 开放。假日开放时间可能调整。',
+          a: '假期时段周一、周二和周三均开放，时间为 10:00–22:00。常规时段仅周四至周日开放。',
         },
         {
-          q: '门票包含其他景点吗？',
-          a: '依季节不同，门票通常包含 Casavegas、笑颜公园等邻近景点。购票时请向售票处确认所含项目。',
+          q: '150 墨西哥比索的门票包含什么？',
+          a: '市旅游局的公园专页列出 Casavegas、刑具博物馆、恐龙公园和笑颜公园。额外活动的条件可向售票处确认。',
         },
         {
-          q: '学生有优惠吗？',
-          a: '有，学生凭有效证件通常享有优惠，团体与学校也有专属价格。请向售票处确认。',
+          q: '去恐龙公园从哪里入园？',
+          a: '从奥里萨巴 Agrícola Moctezuma 社区的卡萨维加斯（Casavegas）入口进入。恐龙公园位于这个园区内。',
+        },
+        {
+          q: '本地居民需要出示什么证件？',
+          a: '市旅游局注明，奥里萨巴居民凭本地选民证免费入园，到入口时请出示该证件。',
+        },
+        {
+          q: '儿童需要买票吗？',
+          a: '市旅游局的 Casavegas 指南写明，身高不超过 1.20 米的儿童免费。购买其他家庭成员的门票前，可在入口确认当天是否适用。',
         },
       ],
     },

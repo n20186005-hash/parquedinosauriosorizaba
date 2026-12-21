@@ -8,6 +8,11 @@ import Footer from '@/components/Footer';
 import TopicPage from '@/components/TopicPage';
 
 const SLUG = 'precios-horarios' as const;
+const CASAVEGAS_SOURCE_LABEL: Record<Locale, string> = {
+  es: 'Política de entrada infantil en Casavegas · Turismo de Orizaba',
+  en: 'Casavegas child admission policy · Orizaba Tourism',
+  zh: 'Casavegas 儿童入园条件 · 奥里萨巴市旅游局',
+};
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -63,7 +68,15 @@ export default async function Page({
   return (
     <>
       <Header />
-      <TopicPage slug={SLUG} locale={locale} />
+      <TopicPage slug={SLUG} locale={locale}>
+        <a
+          href="https://www.orizaba.travel/nidodedragones/"
+          className="underline"
+          style={{ color: 'var(--text-primary)' }}
+        >
+          {CASAVEGAS_SOURCE_LABEL[locale]}
+        </a>
+      </TopicPage>
       <Footer />
     </>
   );
