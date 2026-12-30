@@ -1,0 +1,57 @@
+{
+  "title": "Orizaba Travel Map: 5 Routes from the Dinosaur Park",
+  "description": "Choose from five routes around Orizaba and the valley. Check the map, travel times, transport and admission before you set out.",
+  "heading": "Orizaba in five routes, from Dinosaur Park to the valley",
+  "intro": "Use the map to pick one area per outing. The historic center is walkable, and Casavegas groups three family stops in one complex. Combine short walks with taxis for the botanical garden and the waterside stops. Save Nogales and Ciudad Mendoza for a separate trip.",
+  "mapTitle": "Schematic map of Orizaba and the valley",
+  "mapScrollHint": "If the map is wider than your screen, swipe sideways or press Tab to focus it and use the left and right arrow keys.",
+  "mapCaption": "North is up. The center and Casavegas are enlarged. The lines connect stops in visit order and do not show streets, trails or distances to scale.",
+  "mapDetail": "A: historic center. B: hill, park and garden. C: river, waterfall and springs. D: family complex in the east. E: Nogales and Ciudad Mendoza to the southwest. The list identifies all stops.",
+  "zones": ["Historic center", "Casavegas", "Nogales", "Ciudad Mendoza"],
+  "routeList": "Choose a route",
+  "official": "Official visitor information",
+  "linked": "Stop guide",
+  "sources": "Official maps and tickets",
+  "sourceNames": ["Municipal visitor map", "Casavegas tickets", "Cathedral tower", "Poliforum visitor ticket office", "Paseo de los Ahuehuetes", "911 emergency services"],
+  "timing": "Times are planning ranges. Allow extra time for taxis and entry queues on busy days. Check current opening hours and rates with each venue.",
+  "tickets": "Dinosaur Park prices and opening hours",
+  "home": "Back to the Dinosaur Park guide",
+  "tipsTitle": "Before you go",
+  "tips": [
+    "Start early for the hill and canyon. If it rains or civil protection closes a trail, visit the city center and save the stairs for another day.",
+    "Check the theater program and the official Casavegas ticket page for your chosen date. Buy when you know what time works for the group.",
+    "Save entrance addresses and offline copies of your itinerary and insurance. If you are traveling from abroad, check the paperwork for your nationality with the consulate.",
+    "Carry pesos for small purchases and confirm the taxi fare before boarding. Bring water and shoes with good grip, keep voices low during religious services and call 911 in an emergency."
+  ],
+  "faqTitle": "Common questions",
+  "faqs": [
+    ["Which route works if I only have half a day?", "Choose D if dinosaurs are the priority. All three stops are within Casavegas, and you can shorten the time in the plaza or at the playground. Choose A if you would rather explore downtown on foot."],
+    ["Can I follow these routes without a car?", "Yes. Walk routes A and D once you reach the relevant area. Use taxis and short walks for B and C. For E, arrange your transfers and pickup in Ciudad Mendoza before leaving Orizaba."],
+    ["Does Dinosaur Park admission cover Parque de las Sonrisas?", "The municipal listing includes both in Casavegas admission for out-of-town visitors. Keep the receipt until you finish the circuit and check the current terms before buying."],
+    ["What if it rains or someone needs to avoid stairs?", "Swap Cerro del Borrego or the 500 Steps for City Hall and the historic center. If you mainly want to see the water, choose Ojo de Agua and ask the venue about a suitable entrance. Skip wet descents and stay back from the riverbank."]
+  ],
+  "routes": {
+    "culture": ["History and architecture", "2–3 hr · on foot · City Hall to the theater", "A short walk through the city's past. Start with Orozco's mural and follow the Colón corridor.", "Check the program to see the theater interior. Allow extra time for a performance."],
+    "nature": ["Hillside and gardens", "4–5½ hr · trail, walk and taxi · Cerro del Borrego to BIORI", "Climb the hillside in the morning, then spend the afternoon with botanical collections.", "Confirm pedestrian access to the hill and stay on the official trail. If it is closed, spend longer at Alameda and BIORI. The Poliforum ticket office lists BIORI admission."],
+    "water": ["River, waterfall and springs", "3½–5 hr · walk and two taxis · Plaza Pichucalco to Ojo de Agua", "Visit the Orizaba River, the Río Blanco canyon and a spring on the east side of this inland valley. Each stop has a separate entrance.", "Ask for the 500 Steps entrance near highway kilometer 273+620. Avoid walking along the highway shoulder. In bad weather, skip the descent and continue to Ojo de Agua if it is open."],
+    "family": ["Dinosaurs with children", "2½–3½ hr · walk within the grounds · Casavegas to Sonrisas", "See the dinosaurs and leave time for play on one outing with a single arrival at the complex.", "The municipal Dinosaur Park listing gives a 10:00 opening time, Thursday to Sunday in the regular season and daily in the vacation season. Check which schedule applies before buying at the Casavegas ticket office or its official online sales. If children are sensitive to the figures' sounds, move on to Sonrisas earlier."],
+    "valley": ["Valley towns and riverside forest", "4½–6 hr · car or prearranged taxi · Orizaba, Nogales, Ciudad Mendoza and back", "Explore the valley southwest of Orizaba through a lagoon, a stand of Montezuma cypresses and its textile history. Include road time and a meal in the trip.", "Arrange a pickup in Ciudad Mendoza before leaving. Ask the municipality about guided outings and trail access. If the river rises or the path closes, spend longer at Punto Santa Rosa."]
+  },
+  "stops": {
+    "cityHall": ["Orizaba City Hall", "30–45 min · morning", "Start on Colón Poniente. The municipality lists free access to the building. Give Orozco's mural priority and ask about museum tickets if you want to see the galleries."],
+    "cathedral": ["San Miguel Cathedral", "20–35 min · midmorning", "Walk 7–12 min from City Hall. See the square and exterior, and enter outside services if the church is open. The tower tour has separate times and admission."],
+    "theater": ["Ignacio de la Llave Theater", "15–25 min · late morning", "Walk 2–5 min from the cathedral. See the façade on Colón Oriente and check the program and admission terms if you want to attend a performance."],
+    "borrego": ["Cerro del Borrego", "1¾–2½ hr · early morning", "Start at the Sur 18 trail entrance. This estimate covers the climb, return along the same trail and a rest at the top. The glass lookout charges a separate fee for hikers."],
+    "alameda": ["Alameda Francisco Gabilondo Soler", "25–40 min · around noon", "After descending to Sur 18, allow a 10–20 min walk. Stroll along Colón Poniente and take a break in the shade. The park walk is free and activities have their own terms."],
+    "biori": ["BIORI Botanical Garden", "60–90 min · early afternoon", "Allow 10–20 min by taxi from Alameda to Avenida de las Palmas. The municipal price for out-of-town visitors is MXN 50. With an hour, prioritize the orchid house and the gardens."],
+    "river": ["Paseo del Río", "35–60 min · first thing in the morning", "Enter at Plaza Pichucalco. Walk a short out-and-back stretch to return to your pickup point. Access to the river walk is free."],
+    "steps": ["500 Steps and Elephant Waterfall", "60–90 min · midmorning", "Allow 20–30 min by taxi from Plaza Pichucalco. The municipality lists free access. Descend only when the trail is open and allow time for the climb back."],
+    "springs": ["Ojo de Agua Lagoon", "40–75 min · midday or early afternoon", "Allow 15–25 min by taxi from the steps to Calle 1. Lagoon access is free, and the children's water park has a separate listing. Follow posted notices if you plan to swim."],
+    "casavegas": ["Casavegas", "25–40 min · at opening", "Enter on Avenida Cri-Cri. Buy or validate admission and locate the exit. The municipality lists MXN 150 for out-of-town visitors, including Dinosaur Park and Sonrisas."],
+    "dinosaurs": ["Orizaba Dinosaur Park", "60–85 min · early in the visit", "Allow 5–15 min on foot from the Casavegas entrance, depending on the queue and where you start. Follow the signs inside the complex and keep your ticket."],
+    "smiles": ["Parque de las Sonrisas", "35–55 min · after the dinosaurs", "Allow 5–15 min on foot from the dinosaur circuit using the gates that are open. Agree on a meeting point and spend time at the play areas included with admission."],
+    "nogales": ["Nogales Lagoon", "35–55 min · midmorning", "Allow 25–40 min by road from downtown Orizaba. Pause at the shore and ask the municipality about special hours or charges during events."],
+    "ahuehuetes": ["Ciudad de los Ahuehuetes", "45–75 min · before lunch", "Allow a 10–20 min drive from the lagoon toward Ciudad Mendoza. Confirm which entrance is open and ask about scheduled walks. Follow a short riverside stretch and return the same way."],
+    "santaRosa": ["Punto Santa Rosa", "45–75 min · lunchtime", "Allow 5–15 min by road from the forest to central Ciudad Mendoza. Check the complex's posted opening hours and pay for purchases at each business. Allow 25–45 min by car back to Orizaba."]
+  }
+}

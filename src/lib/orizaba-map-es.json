@@ -1,0 +1,57 @@
+{
+  "title": "Mapa turístico de Orizaba: 5 rutas desde el Dinoparque",
+  "description": "Elige entre cinco rutas por Orizaba y el valle. Consulta el mapa, los tiempos, el transporte y las entradas antes de salir.",
+  "heading": "Orizaba en cinco rutas: del Dinoparque al valle",
+  "intro": "Usa el mapa para elegir una zona por salida. El centro histórico se recorre a pie y Casavegas concentra tres paradas familiares. Para el jardín y los paisajes de agua conviene combinar caminatas con taxi. Nogales y Ciudad Mendoza funcionan mejor como excursión aparte.",
+  "mapTitle": "Mapa esquemático de Orizaba y el valle",
+  "mapScrollHint": "Si el mapa no cabe en pantalla, deslízalo hacia los lados o enfócalo con Tab y usa las flechas izquierda y derecha.",
+  "mapCaption": "Norte arriba. El centro y el complejo de Casavegas están ampliados. Las líneas unen paradas en orden de visita y no representan calles, senderos ni distancias a escala.",
+  "mapDetail": "A: centro histórico. B: cerro, parque y jardín. C: ribera, cascada y manantial. D: complejo familiar al este. E: Nogales y Ciudad Mendoza al suroeste. La lista identifica todas las paradas.",
+  "zones": ["Centro histórico", "Casavegas", "Nogales", "Ciudad Mendoza"],
+  "routeList": "Elige una ruta",
+  "official": "Información oficial",
+  "linked": "Guía de la parada",
+  "sources": "Mapas y entradas oficiales",
+  "sourceNames": ["Mapa turístico municipal", "Boletos de Casavegas", "Torre de la Catedral", "Taquilla turística de Poliforum", "Paseo de los Ahuehuetes", "Emergencias 911"],
+  "timing": "Los tiempos son rangos de planificación. Añade la espera de taxi y las filas en días de alta demanda. Consulta los horarios y las tarifas vigentes con cada recinto.",
+  "tickets": "Precios y horarios del Dinoparque",
+  "home": "Volver a la guía del Dinoparque",
+  "tipsTitle": "Antes de salir",
+  "tips": [
+    "Sal temprano al cerro y al cañón. Si llueve o Protección Civil cierra un sendero, elige una visita urbana y deja las escaleras para otro día.",
+    "Revisa la cartelera del teatro antes de salir y la venta oficial de Casavegas para la fecha elegida. Compra cuando tengas claro el horario de tu grupo.",
+    "Guarda la dirección de cada acceso y una copia sin conexión de tu itinerario y tu seguro. Si viajas desde el extranjero, revisa con el consulado los documentos que te corresponden.",
+    "Lleva pesos para compras pequeñas y acuerda o confirma la tarifa del taxi antes de subir. Lleva agua y calzado con agarre, guarda silencio si hay un oficio religioso y llama al 911 en una emergencia."
+  ],
+  "faqTitle": "Preguntas frecuentes",
+  "faqs": [
+    ["¿Qué ruta conviene si solo tengo media jornada?", "Elige la D si tu prioridad son los dinosaurios. Las tres paradas están en el complejo de Casavegas y puedes recortar el tiempo en la plaza o en los juegos. Si prefieres caminar por el centro, elige la A."],
+    ["¿Puedo hacer estas rutas sin coche?", "Sí. Haz la A y la D a pie una vez en su zona. Para la B y la C combina caminatas con taxi. Para la E acuerda los traslados y el regreso desde Ciudad Mendoza antes de salir de Orizaba."],
+    ["¿El boleto del Dinoparque cubre el Parque de las Sonrisas?", "La ficha municipal incluye ambos en la entrada de Casavegas para visitantes foráneos. Guarda el comprobante hasta terminar el circuito y verifica las condiciones vigentes antes de comprar."],
+    ["¿Qué hago si llueve o viajo con alguien que evita escaleras?", "Cambia el Cerro del Borrego o los 500 Escalones por el Palacio Municipal y el centro. Si solo quieres ver el agua, elige Ojo de Agua y confirma un acceso cómodo en el recinto. Evita las bajadas mojadas y los bordes del cauce."]
+  ],
+  "routes": {
+    "culture": ["Historia y arquitectura", "2–3 h · a pie · del Palacio Municipal al Teatro", "Para conocer el pasado de Orizaba en un paseo corto. Empieza por el mural de Orozco y sigue por el corredor de Colón.", "Consulta la cartelera si quieres ver el teatro por dentro. Una función se suma al tiempo indicado."],
+    "nature": ["Cerro y jardines", "4–5½ h · sendero, paseo y taxi · del Cerro del Borrego a BIORI", "Para caminar con desnivel por la mañana y pasar la tarde entre colecciones de plantas.", "Confirma el acceso peatonal al cerro y sube solo por el sendero oficial. Si está cerrado, alarga la visita a la Alameda y a BIORI. Consulta la taquilla de Poliforum para comprar la entrada de BIORI."],
+    "water": ["Ribera, cascada y manantial", "3½–5 h · paseo y dos taxis · de Plaza Pichucalco a Ojo de Agua", "En este valle interior enlazas el río Orizaba, el cañón del Río Blanco y un manantial al este. Son tres recintos con accesos distintos.", "Pide que el taxi te deje en el acceso de los 500 Escalones junto al km 273+620. No camines por el acotamiento de la autopista. Con mal tiempo, omite la bajada y pasa a Ojo de Agua si el recinto sigue abierto."],
+    "family": ["Dinosaurios con niños", "2½–3½ h · a pie dentro del complejo · de Casavegas a Sonrisas", "Para un grupo que quiere ver los dinosaurios y dejar tiempo de juego, con una sola llegada al complejo.", "La ficha municipal del Dinoparque publica apertura a las 10:00, de jueves a domingo en temporada regular y a diario en temporada vacacional. Confirma la temporada aplicable antes de comprar en la taquilla o en la venta oficial de Casavegas. Si el ruido de las figuras incomoda a los niños, pasa antes a Sonrisas."],
+    "valley": ["Pueblos del valle y bosque ribereño", "4½–6 h · coche o taxi acordado · Orizaba, Nogales, Ciudad Mendoza y regreso", "Para ver el valle al suroeste de Orizaba entre laguna, ahuehuetes y legado textil. Reserva el tramo de carretera y la comida como parte de la excursión.", "Acuerda la recogida en Ciudad Mendoza antes de salir. Consulta al municipio por recorridos y acceso al bosque. Si el río crece o el paso está cerrado, dedica más tiempo a Punto Santa Rosa."]
+  },
+  "stops": {
+    "cityHall": ["Palacio Municipal", "30–45 min · por la mañana", "Empieza en Colón Poniente. La ficha municipal indica entrada libre al palacio. Prioriza el mural de Orozco y consulta el boleto si quieres sumar las salas del museo."],
+    "cathedral": ["Catedral de San Miguel", "20–35 min · media mañana", "Desde el palacio, 7–12 min a pie. Visita la plaza y el exterior; entra al templo fuera de los oficios si está abierto. La visita a la torre tiene horario y boleto propios."],
+    "theater": ["Teatro Ignacio de la Llave", "15–25 min · final de la mañana", "Desde la catedral, 2–5 min a pie. Mira la fachada de Colón Oriente; para entrar, consulta el programa y las condiciones de la función."],
+    "borrego": ["Cerro del Borrego", "1¾–2½ h · primera parte de la mañana", "Empieza en el acceso peatonal de Sur 18. El tiempo incluye subida y bajada por el mismo sendero y un descanso arriba. La Atalaya de Cristal tiene tarifa propia si subes a pie."],
+    "alameda": ["Alameda Francisco Gabilondo Soler", "25–40 min · hacia el mediodía", "Tras bajar a Sur 18, calcula 10–20 min a pie. Pasea por Colón Poniente y descansa a la sombra. El paseo por el parque es libre; las actividades tienen sus propias condiciones."],
+    "biori": ["Jardín Botánico BIORI", "60–90 min · primera parte de la tarde", "Desde la Alameda, 10–20 min en taxi hasta Avenida de las Palmas. La tarifa municipal para foráneos es de 50 MXN. Prioriza el orquideario y los jardines si dispones de una hora."],
+    "river": ["Paseo del Río", "35–60 min · al inicio de la mañana", "Entra por Plaza Pichucalco. Haz un tramo corto de ida y vuelta para regresar al punto de recogida. La ribera tiene acceso libre."],
+    "steps": ["500 Escalones y Cascada del Elefante", "60–90 min · media mañana", "Desde Plaza Pichucalco, 20–30 min en taxi. El acceso municipal es libre. Baja solo si el sendero está habilitado y reserva tiempo para volver a subir."],
+    "springs": ["Laguna de Ojo de Agua", "40–75 min · mediodía o primera parte de la tarde", "Desde los escalones, 15–25 min en taxi hasta Calle 1. La laguna es de acceso libre; el parque acuático infantil tiene su propia ficha. Sigue los avisos del recinto si quieres nadar."],
+    "casavegas": ["Casavegas", "25–40 min · al abrir", "Entra por Avenida Cri-Cri. Compra o valida el acceso y localiza la salida. La entrada municipal para foráneos figura en 150 MXN e incluye el Dinoparque y Sonrisas."],
+    "dinosaurs": ["Expo Parque de los Dinosaurios", "60–85 min · primera parte de la visita", "Desde la entrada de Casavegas, reserva 5–15 min a pie según la fila y la zona de partida. Sigue las señales internas y conserva el boleto del complejo."],
+    "smiles": ["Parque de las Sonrisas", "35–55 min · después de los dinosaurios", "Desde el circuito de figuras, calcula 5–15 min a pie por los accesos abiertos. Acuerda un punto de reunión y aprovecha los juegos incluidos en la entrada."],
+    "nogales": ["Laguna de Nogales", "35–55 min · media mañana", "Desde el centro de Orizaba, calcula 25–40 min por carretera. Haz una parada en la orilla y consulta al municipio si hay horario especial o cobro por un evento."],
+    "ahuehuetes": ["Ciudad de los Ahuehuetes", "45–75 min · antes de comer", "Desde la laguna, 10–20 min en coche hacia Ciudad Mendoza. Confirma el acceso habilitado y pregunta por recorridos programados. Haz un tramo corto por la ribera y vuelve por el mismo camino."],
+    "santaRosa": ["Punto Santa Rosa", "45–75 min · a la hora de comer", "Desde el paseo, calcula 5–15 min en coche al centro de Ciudad Mendoza. El recinto publica su horario comercial; cada local cobra su consumo. Reserva 25–45 min en coche para volver a Orizaba."]
+  }
+}

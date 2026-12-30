@@ -3,6 +3,7 @@ import { MetadataRoute } from 'next';
 import { SITE } from '@/lib/site-config';
 import { nearbyAlternates, nearbyPath, nearbyPlaces } from '@/lib/nearby';
 import { routing } from '@/i18n/routing';
+import { orizabaMapAlternates, orizabaMapPath } from '@/lib/orizaba-map';
 
 export const dynamic = 'force-static';
 
@@ -41,6 +42,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
         alternates: { languages },
       });
     }
+  }
+
+  const mapLanguages = orizabaMapAlternates();
+  for (const locale of locales) {
+    sitemap.push({
+      url: baseUrl + orizabaMapPath(locale),
+      alternates: { languages: mapLanguages },
+    });
   }
 
   return sitemap;

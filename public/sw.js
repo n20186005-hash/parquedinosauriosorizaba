@@ -66,8 +66,75 @@ async function networkFirst(request) {
   }
 }
 
+const MAP_OFFLINE = {
+  es: {
+    title: 'Mapa de Orizaba sin conexión',
+    message: 'Vuelve a abrir el mapa cuando tengas conexión.',
+    home: 'Ir a la guía del Dinoparque',
+  },
+  en: {
+    title: 'Orizaba map unavailable offline',
+    message: 'Open the map again when you are back online.',
+    home: 'Go to the Dinosaur Park guide',
+  },
+  zh: {
+    title: '离线时无法打开奥里萨巴地图',
+    message: '恢复网络连接后，请重新打开地图。',
+    home: '前往恐龙公园攻略',
+  },
+};
+
+const MAP_LOCALE_BY_PATH = new Map(
+  Object.keys(MAP_OFFLINE).flatMap((locale) => {
+    const path = `/${locale}/orizaba-travel-map`;
+    return ['', '/', '.html', '/index.html'].map((suffix) => [path + suffix, locale]);
+  })
+);
+
+async function fetchTravelMap(request, locale) {
+  try {
+    return await fetch(request, { cache: 'no-store' });
+  } catch {
+    const { title, message, home } = MAP_OFFLINE[locale];
+    const html = `<!doctype html>
+<html lang="${locale}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>${title}</title>
+</head>
+<body>
+  <main>
+    <h1>${title}</h1>
+    <p>${message}</p>
+    <a href="/${locale}/">${home}</a>
+  </main>
+</body>
+</html>`;
+    return new Response(html, {
+      status: 503,
+      headers: {
+        'Content-Type': 'text/html; charset=utf-8',
+        'Content-Language': locale,
+        'Cache-Control': 'no-store',
+        'X-Robots-Tag': 'noindex',
+      },
+    });
+  }
+}
+
 self.addEventListener('fetch', (event) => {
   const request = event.request;
+  const url = new URL(request.url);
+  const mapLocale = MAP_LOCALE_BY_PATH.get(url.pathname);
+  if (mapLocale) {
+    if (request.method === 'GET' && url.origin === self.location.origin) {
+      event.respondWith(fetchTravelMap(request, mapLocale));
+    }
+    return;
+  }
+
   if (request.method !== 'GET' || !request.url.startsWith(self.location.origin)) {
     return;
   }

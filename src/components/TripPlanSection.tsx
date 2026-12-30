@@ -1,7 +1,10 @@
-import { useTranslations, useMessages } from 'next-intl';
+import { useTranslations, useMessages, useLocale } from 'next-intl';
+import type { Locale } from '@/i18n/routing';
+import { orizabaMapLabels, orizabaMapPath } from '@/lib/orizaba-map';
 
 export default function TripPlanSection() {
   const t = useTranslations('tripPlan');
+  const locale = useLocale() as Locale;
   const messages = useMessages() as any;
   const routeBlock = messages?.tripPlan?.routes;
   const halfDay: string[] = routeBlock?.halfDay?.items || [];
@@ -60,6 +63,16 @@ export default function TripPlanSection() {
             </div>
           ))}
         </div>
+
+        <p className="mb-10 text-center">
+          <a
+            className="inline-flex min-h-12 items-center font-medium underline underline-offset-4"
+            style={{ color: 'var(--text-primary)' }}
+            href={orizabaMapPath(locale)}
+          >
+            {orizabaMapLabels[locale]}
+          </a>
+        </p>
 
         {/* 按人群定制 */}
         <h3 className="font-display text-xl font-semibold mb-5 text-center" style={{ color: 'var(--text-primary)' }}>
