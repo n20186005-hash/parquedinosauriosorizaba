@@ -12,11 +12,19 @@ export default function PwaRegister() {
     ) {
       return;
     }
-    window.addEventListener('load', () => {
+    const register = () => {
       navigator.serviceWorker.register('/sw.js').catch(() => {
         /* 静态托管环境下 SW 不可用属正常情况 */
       });
-    });
+    };
+
+    if (document.readyState === 'complete') {
+      register();
+      return;
+    }
+
+    window.addEventListener('load', register, { once: true });
+    return () => window.removeEventListener('load', register);
   }, []);
 
   return null;
