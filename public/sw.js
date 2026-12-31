@@ -69,17 +69,17 @@ async function networkFirst(request) {
 const MAP_OFFLINE = {
   es: {
     title: 'Mapa de Orizaba sin conexión',
-    message: 'Vuelve a abrir el mapa cuando tengas conexión.',
+    message: 'Cuando recuperes la conexión, podrás volver a la página de inicio o abrir el mapa de nuevo.',
     home: 'Ir a la guía del Dinoparque',
   },
   en: {
     title: 'Orizaba map unavailable offline',
-    message: 'Open the map again when you are back online.',
+    message: 'Once you’re back online, you can return to the home page or reopen the map.',
     home: 'Go to the Dinosaur Park guide',
   },
   zh: {
     title: '离线时无法打开奥里萨巴地图',
-    message: '恢复网络连接后，请重新打开地图。',
+    message: '恢复网络连接后，你可以返回网站首页或重新打开地图。',
     home: '前往恐龙公园攻略',
   },
 };
@@ -108,7 +108,7 @@ async function fetchTravelMap(request, locale) {
   <main>
     <h1>${title}</h1>
     <p>${message}</p>
-    <a href="/${locale}/">${home}</a>
+    <a href="/${locale}">${home}</a>
   </main>
 </body>
 </html>`;
